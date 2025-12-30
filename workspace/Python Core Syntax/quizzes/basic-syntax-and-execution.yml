@@ -1,0 +1,178 @@
+- question: Python 核心语法最主要的作用是什么？
+  options:
+    A: 提供一套基础规则和结构，让计算机能够正确理解和执行指令
+    B: 提高代码的运行速度
+    C: 让代码可以在任何操作系统上运行
+    D: 简化程序的调试过程
+  answer: A
+  explanation: 根据文档，核心语法是编写程序时必须遵循的‘基础规则和结构’，它定义了代码的基本组成方式，就像‘写作规范’，其核心目的是让计算机能正确理解和执行。
+- question: Python 中，使用什么方式来定义代码块（如循环体、条件分支）？
+  options:
+    A: 花括号 {}
+    B: 关键字 `begin` 和 `end`
+    C: 缩进（空格或制表符）
+    D: 圆括号 ()
+  answer: C
+  explanation: 文档明确指出，Python‘使用缩进定义代码块’，这是其最独特的特性之一，用于表示代码间的从属关系。
+- question: 以下关于 Python 变量类型声明的描述，哪项是正确的？
+  options:
+    A: 声明变量时必须指定其数据类型（如 int， str）
+    B: 变量类型一旦确定就不能改变
+    C: Python 是动态类型语言，声明变量时无需指定类型，解释器在运行时自动推断
+    D: 必须使用 `var` 关键字来声明变量
+  answer: C
+  explanation: 文档‘关键特征’部分提到，Python 是‘动态类型’语言，在声明变量时‘无需预先指定变量的数据类型’。
+- question: 当我们执行 `python my_script.py` 命令时，起到核心作用的程序是什么？
+  options:
+    A: Python 编译器
+    B: 操作系统内核
+    C: 文本编辑器
+    D: Python 解释器
+  answer: D
+  explanation: 文档在简单类比和常见问题中均指出，Python 解释器是读取、解释并执行 `.py` 文件的程序，就像一位‘忠实的厨师’。
+- question: 在 Python 代码中，`print` 函数的主要作用是什么？
+  options:
+    A: 从键盘读取用户输入
+    B: 向控制台（屏幕）输出信息
+    C: 将数据保存到文件中
+    D: 定义一个变量
+  answer: B
+  explanation: 代码示例的第一部分明确写出：‘打印输出：向控制台显示信息’。
+- question: 在 Python 中，下列哪个符号用于创建列表（list）数据类型？
+  options:
+    A: 圆括号 ()
+    B: 方括号 []
+    C: 花括号 {}
+    D: 尖括号 <>
+  answer: B
+  explanation: 文档关键特征中提到‘列表 []’，代码示例中也使用 `courses = ["数学", ...]` 来创建列表。
+- question: Python 中，`if` 语句或 `for` 循环语句的末尾通常需要添加什么符号？
+  options:
+    A: 分号（;）
+    B: 句号（.）
+    C: 冒号（:）
+    D: 不需要任何特殊符号
+  answer: C
+  explanation: 在代码示例的 `if` 和 `for` 语句后都标明了‘注意：...语句后面的冒号‘:’’，这是语法规则的一部分。
+- question: 以下哪一项不是 Python 核心语法的关键特征？
+  options:
+    A: 代码简洁易读
+    B: 使用缩进定义代码块
+    C: 动态类型
+    D: 需要先编译成可执行文件才能运行
+  answer: D
+  explanation: 文档说明 Python 是‘解释型语言’，通常‘直接运行源代码’，而不是先编译。选项 C 描述的是编译型语言（如 C）的特征。
+- question: 如果一个变量被赋值为 `is_active = True`，那么这个变量的数据类型是什么？
+  options:
+    A: 字符串（str）
+    B: 整数（int）
+    C: 布尔值（bool）
+    D: 浮点数（float）
+  answer: C
+  explanation: 在代码示例中，`is_student = True` 被明确注释为‘布尔值（bool）类型’。`True` 是布尔类型的字面值。
+- question: 在函数定义中，使用哪个关键字来标明函数体的开始？
+  options:
+    A: def
+    B: function
+    C: func
+    D: define
+  answer: A
+  explanation: 代码示例中定义函数的部分清晰地写道：‘定义函数：使用 def 关键字’。
+- question: Python 中，用于表示单行注释的符号是什么？
+  options:
+    A: '#'
+    B: /* ... */
+    C: --
+    D: //
+  answer: A
+  explanation: 在提供的代码示例中，所有解释性文本都以 `#` 开头，例如 `# 1. 打印输出：...`。
+- question: 想要将多条语句写在同一行，应该用什么符号分隔它们？
+  options:
+    A: 分号（;）
+    B: 点号（.）
+    C: 逗号（,）
+    D: 冒号（:）
+  answer: A
+  explanation: 在常见问题 Q3 中说明：如果想在同一行写多条语句，‘可以用分号 ; 来分隔它们’，但不建议这样做。
+- question: 在类比中，Python 解释器被比作什么角色？
+  options:
+    A: 菜谱作者
+    B: 忠实的厨师
+    C: 菜谱格式
+    D: 厨房用具
+  answer: B
+  explanation: 文档在‘简单类比’部分写道：‘Python 解释器：就像一位忠实的厨师。你把写好的菜谱递给他，他逐行阅读...然后立即动手执行。’
+- question: Python 源代码文件通常使用什么扩展名？
+  options:
+    A: .txt
+    B: .py
+    C: .exe
+    D: .code
+  answer: B
+  explanation: 在‘如何执行此代码’步骤1中明确要求：‘将以上代码复制保存到一个文本文件中，命名为 `first_program.py` (注意后缀是
+    `.py`)。’
+- question: 以下哪个选项正确地展示了一个 Python 字典（dictionary）的创建？
+  options:
+    A: dict = ()
+    B: dict = []
+    C: dict = <>
+    D: dict = {}
+  answer: D
+  explanation: 文档在‘关键特征’的‘丰富的内置数据结构’中提到了‘字典 {}’。虽然集合也用 `{}`，但创建空集合通常用 `set()`，而空字典用
+    `{}`。
+- question: 关于 Python 语句的结束，最常规和推荐的做法是什么？
+  options:
+    A: 每条语句必须以分号（;）结束
+    B: 必须使用 `end` 关键字结束
+    C: 必须用空行分隔每条语句
+    D: 换行符就表示一条语句的结束
+  answer: D
+  explanation: 常见问题 Q3 的答案指出：‘在 Python 中，换行符通常就表示一条语句的结束。’并说明通常不需要分号。
+- question: 在 `for course in courses:` 这行代码中，冒号（:）的作用是什么？
+  options:
+    A: 表示一个语句的结束
+    B: 表示接下来是循环体代码块，循环体需要缩进
+    C: 用于分隔循环条件和循环体
+    D: 它是一个可选的装饰符号
+  answer: B
+  explanation: 结合文档中对冒号和缩进的说明，冒号是语法结构的一部分，它预示着接下来是一个需要缩进的代码块。
+- question: Python 解释器执行 `.py` 文件的基本过程是什么？
+  options:
+    A: 一次性将整个文件编译成机器码，然后执行
+    B: 将代码转换成另一种高级语言再执行
+    C: 逐行读取源代码，检查语法并立即解释执行
+    D: 仅在运行时遇到错误时才检查语法
+  answer: C
+  explanation: 常见问题 Q2 的答案详细描述了过程：解释器‘从上到下、从左到右地读取’文本，检查语法，‘立即将每一条有效的语句...转换成...指令并执行’。
+- question: 设计者认为使用缩进而非花括号的主要优点是什么？
+  options:
+    A: 能让代码运行更快
+    B: 强制代码具有一致、清晰的可视化结构，增强可读性
+    C: 能自动修复逻辑错误
+    D: 允许更灵活的代码格式
+  answer: B
+  explanation: 在常见问题 Q1 的答案中解释：强制缩进使得代码具有‘一致、清晰的可视化结构’，是设计哲学‘优雅、明确、简单’的体现。
+- question: 在代码 `print("-" * 30)` 中，`"-" * 30` 的作用是什么？
+  options:
+    A: 将字符串“-”重复30次并连接成一个新字符串
+    B: 计算数字30的负数
+    C: 这是一个无效的语法，会报错
+    D: 将数字30转换为字符串
+  answer: A
+  explanation: 这是 Python 中字符串与整数乘法的特性，其结果是重复该字符串。代码后的注释也说明了其目的是‘打印一条分隔线’。
+- question: 下面哪段代码正确地展示了 Python 的条件判断结构？
+  options:
+    A: 'if x > 5: print(''Large'')'
+    B: if x > 5 then print('Large')
+    C: if (x > 5) { print('Large') }
+    D: if x > 5 -> print('Large')
+  answer: A
+  explanation: Python 的条件判断语法是 `if 条件表达式:`，后跟冒号和缩进的代码块。选项 C 是单行语句的合法写法（虽然通常建议换行缩进）。
+- question: 根据文档中的‘简单类比’，代码中的‘缩进’相当于菜谱中的什么？
+  options:
+    A: 菜谱的标题
+    B: 食材列表
+    C: 烹饪的总时间
+    D: 主步骤下的子步骤层级
+  answer: D
+  explanation: 文档在类比中明确写道：‘缩进：就像菜谱中步骤的层级。主步骤...可能包含几个子步骤...子步骤需要向右缩进，表示它们属于...’

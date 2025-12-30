@@ -1,0 +1,251 @@
+{
+  "concept": "Python Core Syntax/Data Structures",
+  "concept_slug": "data-structures",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:37:01.340182",
+  "total_questions": 20,
+  "correct_count": 20,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "Python 中的核心语法和数据结构是什么关系？",
+      "options": [
+        "核心语法是代码书写的规则，数据结构是存储和组织数据的容器。",
+        "核心语法决定数据如何存储，数据结构决定代码如何书写。",
+        "两者是同一个概念，只是不同的说法。",
+        "核心语法是数据结构的一种特殊形式。"
+      ],
+      "user_answer": "核心语法是代码书写的规则，数据结构是存储和组织数据的容器。",
+      "correct_answer": "核心语法是代码书写的规则，数据结构是存储和组织数据的容器。",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪一项是Python核心语法的关键特征？",
+      "options": [
+        "必须预先声明变量类型",
+        "使用大括号`{}`定义代码块",
+        "使用缩进来定义代码块",
+        "代码执行前需要编译成机器码"
+      ],
+      "user_answer": "使用缩进来定义代码块",
+      "correct_answer": "使用缩进来定义代码块",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，当执行代码 `x = 5; x = 'hello'` 后，变量 `x` 的类型是什么？这体现了Python的什么特性？",
+      "options": [
+        "整数，体现了其静态类型特性",
+        "同时是整数和字符串，体现了其多态特性",
+        "字符串，体现了其动态类型特性",
+        "类型未定义，发生了错误"
+      ],
+      "user_answer": "字符串，体现了其动态类型特性",
+      "correct_answer": "字符串，体现了其动态类型特性",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的类比，Python中的'字典'最适合比作什么？",
+      "options": [
+        "一个有序的工具架",
+        "一本个人通讯录",
+        "一个没有重复物品的抽奖箱",
+        "一个装裱好的固定工具板"
+      ],
+      "user_answer": "一本个人通讯录",
+      "correct_answer": "一本个人通讯录",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，哪种数据结构是'有序、可变的序列'？",
+      "options": [
+        "元组 (tuple)",
+        "字典 (dict)",
+        "列表 (list)",
+        "集合 (set)"
+      ],
+      "user_answer": "列表 (list)",
+      "correct_answer": "列表 (list)",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪行代码会成功修改元组 `dimensions = (1920, 1080)` 的第一个元素？",
+      "options": [
+        "dimensions = (2560, 1080)",
+        "dimensions[0] = 2560",
+        "dimensions.append(2560)",
+        "dimensions.update({0: 2560})"
+      ],
+      "user_answer": "dimensions = (2560, 1080)",
+      "correct_answer": "dimensions = (2560, 1080)",
+      "is_correct": true
+    },
+    {
+      "question": "Python强制使用缩进的主要目的是什么？",
+      "options": [
+        "提高代码的执行速度",
+        "增强代码的可读性和一致性",
+        "减少代码文件的大小",
+        "为了与其他语言区分开来"
+      ],
+      "user_answer": "增强代码的可读性和一致性",
+      "correct_answer": "增强代码的可读性和一致性",
+      "is_correct": true
+    },
+    {
+      "question": "如果你想存储一个程序运行过程中会不断添加新数据的集合，并且需要确保其中没有重复项，应该使用哪种数据结构？",
+      "options": [
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "user_answer": "集合",
+      "correct_answer": "集合",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于Python列表索引的说法，哪一个是正确的？",
+      "options": [
+        "要访问列表的第一个元素，应使用索引0",
+        "列表的索引从1开始",
+        "列表的最后一个元素的索引是-0",
+        "无法通过索引修改列表中的元素"
+      ],
+      "user_answer": "要访问列表的第一个元素，应使用索引0",
+      "correct_answer": "要访问列表的第一个元素，应使用索引0",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码的输出是什么？`unique_numbers = {1, 2, 2, 3, 4, 4}; print(len(unique_numbers))`",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "报错"
+      ],
+      "user_answer": "4",
+      "correct_answer": "4",
+      "is_correct": true
+    },
+    {
+      "question": "在字典`student = {'name': '小红', 'age': 21}`中，如何安全地获取键为'grade'的值，如果不存在则返回'未评级'？",
+      "options": [
+        "student['grade']",
+        "student.get('grade')",
+        "student.fetch('grade', '未评级')",
+        "student.get('grade', '未评级')"
+      ],
+      "user_answer": "student.get('grade', '未评级')",
+      "correct_answer": "student.get('grade', '未评级')",
+      "is_correct": true
+    },
+    {
+      "question": "文档中建议，在'一周的天数'或'坐标点'这类场景下使用元组而不是列表，主要原因是什么？",
+      "options": [
+        "元组的访问速度比列表慢",
+        "列表不能存储字符串类型的数据",
+        "元组可以更直观地表示不应该改变的数据",
+        "元组占用的内存总是比列表少"
+      ],
+      "user_answer": "元组可以更直观地表示不应该改变的数据",
+      "correct_answer": "元组可以更直观地表示不应该改变的数据",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪段代码正确地创建了一个包含三个元素的列表？",
+      "options": [
+        "my_list = (1, 2, 3)",
+        "my_list = {1, 2, 3}",
+        "my_list = {'a':1, 'b':2, 'c':3}",
+        "my_list = [1, 2, 3]"
+      ],
+      "user_answer": "my_list = [1, 2, 3]",
+      "correct_answer": "my_list = [1, 2, 3]",
+      "is_correct": true
+    },
+    {
+      "question": "Python解释器逐行执行源代码，而不需要预先将其全部编译为机器码。这体现了Python的什么特性？",
+      "options": [
+        "解释型语言",
+        "动态类型",
+        "面向对象",
+        "语法简洁"
+      ],
+      "user_answer": "解释型语言",
+      "correct_answer": "解释型语言",
+      "is_correct": true
+    },
+    {
+      "question": "对于数据结构'集合(set)'，以下哪项描述是正确的？",
+      "options": [
+        "集合中的元素是有序的",
+        "集合中的元素是可变的",
+        "集合中的元素是唯一的",
+        "集合可以包含重复的元素"
+      ],
+      "user_answer": "集合中的元素是唯一的",
+      "correct_answer": "集合中的元素是唯一的",
+      "is_correct": true
+    },
+    {
+      "question": "当函数需要返回多个值时，文档中推荐使用哪种数据结构来接收这些返回值？",
+      "options": [
+        "列表，因为它可以方便地添加更多返回值",
+        "字典，因为可以为每个返回值命名",
+        "集合，可以自动处理重复的返回值",
+        "元组，因为返回值通常是固定且不应被意外修改的"
+      ],
+      "user_answer": "元组，因为返回值通常是固定且不应被意外修改的",
+      "correct_answer": "元组，因为返回值通常是固定且不应被意外修改的",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，`f\"{name}已成年。\"` 这种语法叫什么？它的主要作用是什么？",
+      "options": [
+        "原始字符串，用于防止转义字符生效",
+        "多行字符串，用于书写长文本",
+        "字节字符串，用于处理二进制数据",
+        "格式化字符串字面值（f-string），用于在字符串中嵌入表达式"
+      ],
+      "user_answer": "格式化字符串字面值（f-string），用于在字符串中嵌入表达式",
+      "correct_answer": "格式化字符串字面值（f-string），用于在字符串中嵌入表达式",
+      "is_correct": true
+    },
+    {
+      "question": "学完Python基础语法和数据结构后，根据文档建议，下一步最应该学习什么来控制程序流程？",
+      "options": [
+        "类和对象",
+        "条件判断和循环",
+        "模块和包",
+        "异常处理"
+      ],
+      "user_answer": "条件判断和循环",
+      "correct_answer": "条件判断和循环",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪项操作是字典（dict）支持而集合（set）不支持的？",
+      "options": [
+        "通过键（key）来获取关联的值（value）",
+        "使用`in`关键字检查成员是否存在",
+        "添加新元素",
+        "计算元素个数"
+      ],
+      "user_answer": "通过键（key）来获取关联的值（value）",
+      "correct_answer": "通过键（key）来获取关联的值（value）",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的'简单类比'，给一个空盒子贴上标签并放入物品，这个过程类比Python中的什么操作？",
+      "options": [
+        "定义一个函数",
+        "进行一次变量赋值",
+        "创建一个类",
+        "导入一个模块"
+      ],
+      "user_answer": "进行一次变量赋值",
+      "correct_answer": "进行一次变量赋值",
+      "is_correct": true
+    }
+  ]
+}

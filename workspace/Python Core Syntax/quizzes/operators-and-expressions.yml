@@ -1,0 +1,192 @@
+- question: 在Python中，表达式 '3 + 5' 中，'3' 和 '5' 被称为什么？
+  options:
+    A: 操作符
+    B: 操作数
+    C: 表达式
+    D: 关键字
+  answer: B
+  explanation: 在表达式中，被运算符处理的变量或值称为'操作数'。在 '3 + 5' 中，'3' 和 '5' 是操作数，'+' 是运算符，整个结构是一个表达式。
+- question: 以下哪个表达式的结果是布尔值 (True 或 False)?
+  options:
+    A: 10 + 5
+    B: 7 != 3
+    C: 2 * 3
+    D: 4 / 2
+  answer: B
+  explanation: 比较运算符（如 !=, ==, >, < 等）用于比较两个值，其结果总是布尔值 True 或 False。选项C检查7是否不等于3，结果为True。其他选项为算术表达式，结果为数值。
+- question: 假设 a = 10, b = 3，表达式 `a // b` 的结果是什么？
+  options:
+    A: 3.333...
+    B: '1'
+    C: '3'
+    D: '0'
+  answer: C
+  explanation: '`//` 是整除运算符，它执行除法运算后向下取整（对于正数，即舍弃小数部分）。10 除以 3 等于 3.333...，取整后结果为
+    3。'
+- question: Python 中用于计算幂运算（如2的3次方）的运算符是？
+  options:
+    A: ^
+    B: //
+    C: '*'
+    D: '**'
+  answer: D
+  explanation: 在 Python 中，幂运算（指数运算）使用两个星号 `**` 表示。例如，`2 ** 3` 的结果为 8。
+- question: 表达式 `c = 5; c += 2;` 执行后，变量 `c` 的值是多少？
+  options:
+    A: '2'
+    B: '7'
+    C: '5'
+    D: '52'
+  answer: B
+  explanation: '`+=` 是复合赋值运算符，`c += 2` 等价于 `c = c + 2`。初始 `c` 为 5，加上 2 后，`c` 的新值为
+    7。'
+- question: 在逻辑运算中，当使用 `and` 运算符连接两个条件时，整个表达式何时为 True？
+  options:
+    A: 两个条件都为 False 时
+    B: 至少一个条件为 True 时
+    C: 第一个条件为 True 时
+    D: 两个条件都为 True 时
+  answer: D
+  explanation: 逻辑运算符 `and` 表示逻辑'与'。只有当它连接的所有条件（操作数）都为 True 时，整个表达式的结果才为 True。
+- question: 表达式 `is_weekend = False; is_holiday = True; should_relax = is_weekend
+    or is_holiday` 执行后，`should_relax` 的值是什么？
+  options:
+    A: None
+    B: 'False'
+    C: 'True'
+    D: '0'
+  answer: C
+  explanation: 逻辑运算符 `or` 表示逻辑'或'。只要它连接的多个条件中至少有一个为 True，整个表达式的结果就为 True。本题中 `is_holiday`
+    为 True，所以结果为 True。
+- question: Python 中哪个逻辑运算符用于对一个布尔值进行取反？
+  options:
+    A: and
+    B: or
+    C: not
+    D: '!'
+  answer: C
+  explanation: '`not` 是 Python 中的逻辑''非''运算符。它作用于单个布尔值，将其反转：`not True` 为 `False`，`not
+    False` 为 `True`。'
+- question: 已知 `list1 = [1, 2, 3]`， `list2 = [1, 2, 3]`。请问 `list1 is list2` 的结果是什么？
+  options:
+    A: 'False'
+    B: 'True'
+    C: '1'
+    D: 报错
+  answer: A
+  explanation: '`is` 是身份运算符，用于检查两个变量是否指向内存中的同一个对象。`list1` 和 `list2` 虽然值相同，但它们是两个独立的列表对象，所以
+    `list1 is list2` 为 False。'
+- question: 表达式 `2 in [1, 2, 3]` 的结果是？
+  options:
+    A: 'True'
+    B: 'False'
+    C: '2'
+    D: '1'
+  answer: A
+  explanation: '`in` 是成员运算符，用于检查一个值是否存在于序列（如列表、字符串）中。数字 2 在列表 [1, 2, 3] 中，所以表达式结果为
+    True。'
+- question: 以下关于 `==` 和 `is` 的描述，哪一个是正确的？
+  options:
+    A: '`==` 检查对象身份，`is` 检查值是否相等'
+    B: 它们的功能完全相同，可以互换使用
+    C: '`is` 检查对象身份，`==` 检查值是否相等'
+    D: '`is` 只能用于数字，`==` 可以用于任何类型'
+  answer: C
+  explanation: '`==` 是比较运算符，检查两个对象的值是否相等。`is` 是身份运算符，检查两个变量是否引用自同一个对象（即内存地址是否相同）。这是两个根本不同的概念。'
+- question: 表达式 `(score > 60 and attendance > 0.8) or (score > 90)` 中，最终结果 `is_passed`
+    为 True 的条件是什么？
+  options:
+    A: 成绩>60且出勤率>0.8，或者成绩>90（满足其一即可）
+    B: 出勤率必须大于0.8
+    C: 成绩必须大于90
+    D: 成绩必须大于60
+  answer: A
+  explanation: 该表达式由 `or` 连接两部分。`or` 的特性是只要有一部分为真，整体即为真。所以，满足'成绩>60且出勤率>0.8'或者单独满足'成绩>90'，都会使最终结果为
+    True。
+- question: 在不加括号的情况下，Python 表达式 `1 + 2 * 3` 的计算结果是多少？
+  options:
+    A: '9'
+    B: '7'
+    C: '5'
+    D: 报错
+  answer: B
+  explanation: Python 遵循运算符优先级规则。乘法 (`*`) 的优先级高于加法 (`+`)。因此先计算 `2 * 3 = 6`，再计算 `1
+    + 6 = 7`。
+- question: 为了强制先计算加法，表达式 `1 + 2 * 3` 应如何改写？
+  options:
+    A: (1 + 2) * 3
+    B: 1 + (2 * 3)
+    C: '[1 + 2] * 3'
+    D: 无需改写，结果一样
+  answer: A
+  explanation: 使用括号 `()` 可以改变运算的默认顺序，括号内的表达式拥有最高的优先级。`(1 + 2) * 3` 会先计算 `1 + 2 = 3`，再计算
+    `3 * 3 = 9`。
+- question: 在Python中，`10 / 3` 的结果是什么类型？
+  options:
+    A: 整数 (int)
+    B: 浮点数 (float)
+    C: 字符串 (str)
+    D: 布尔值 (bool)
+  answer: B
+  explanation: 在 Python 3 中，标准的除法运算符 `/` 执行的是“真除法”，无论操作数是否为整数，结果总是浮点数。`10 / 3` 的结果约为
+    `3.333...`，是一个浮点数。
+- question: Python 表达式 `5 <= x < 10` 的含义是？
+  options:
+    A: x 大于等于5或者小于10
+    B: x 大于5且小于10
+    C: x 小于等于5或者大于10
+    D: x 大于等于5且小于10
+  answer: D
+  explanation: Python 支持链式比较，`5 <= x < 10` 等价于 `(5 <= x) and (x < 10)`，意思是检查 x 是否在大于等于5且小于10的区间内。
+- question: 表达式 `-7 % 3` 在Python中的计算结果是多少？
+  options:
+    A: '-1'
+    B: '2'
+    C: '1'
+    D: '-2'
+  answer: B
+  explanation: Python 中取模运算 `a % b` 的结果的符号与除数 `b` 相同，且满足公式 `a = b * (a // b) + a %
+    b`。对于 `-7 % 3`，`-7 // 3` 向下取整得 `-3`，根据公式，`-7 = 3 * (-3) + ?`，得出 `? = 2`。
+- question: 假设 `s1 = 'Hello'`， `s2 = 'World'`，表达式 `s1 + ' ' + s2` 的结果是？
+  options:
+    A: '''Hello World'''
+    B: '''HelloWorld'''
+    C: 报错，不能对字符串使用+
+    D: '11'
+  answer: A
+  explanation: 在 Python 中，`+` 运算符对字符串的作用是连接（拼接）。`s1 + ' ' + s2` 将三个字符串按顺序连接起来，结果是
+    `'Hello World'`。
+- question: 对于可变对象（如列表），使用 `is` 进行比较时，什么情况下结果为 True？
+  options:
+    A: 两个列表的内容完全相同时
+    B: 两个列表的第一个元素相同时
+    C: 两个列表的长度相同时
+    D: 两个变量指向内存中同一个列表对象时
+  answer: D
+  explanation: '`is` 运算符检查的是对象身份（内存地址），而不是值。无论对象是可变还是不可变，只有当两个变量是同一个对象的引用（别名）时，`a
+    is b` 才为 True。'
+- question: 逻辑运算符具有短路特性。对于表达式 `True or (x / 0)`，会发生什么？
+  options:
+    A: 结果为 True，且不会计算 `(x / 0)` 部分
+    B: 因为除零错误 (ZeroDivisionError) 而崩溃
+    C: 结果为 False
+    D: 结果为 None
+  answer: A
+  explanation: '`or` 运算符是短路的：如果第一个操作数为 True，整个表达式已经确定为 True，Python 解释器将不会（也不需要）计算第二个操作数，因此避免了潜在的除零错误。'
+- question: 以下哪个语句会修改字符串变量 `text` 的内容？
+  options:
+    A: text = 'hello'
+    B: text.replace('h', 'H')
+    C: text.upper()
+    D: text += ' world'
+  answer: D
+  explanation: 字符串在 Python 中是不可变对象。`+=` 看起来是修改，实际上是创建了一个新的字符串对象并赋值给 `text`。选项A是赋值，选项C和D的方法都是返回新字符串，原字符串不变。
+- question: 表达式 `'apple' not in ['banana', 'orange', 'grape']` 的结果是？
+  options:
+    A: '0'
+    B: 'False'
+    C: 'True'
+    D: '1'
+  answer: C
+  explanation: '`not in` 是成员运算符 `in` 的否定形式。它检查一个值是否**不**存在于指定的序列中。''apple'' 不在列表 `[''banana'',
+    ''orange'', ''grape'']` 中，所以表达式结果为 True。'

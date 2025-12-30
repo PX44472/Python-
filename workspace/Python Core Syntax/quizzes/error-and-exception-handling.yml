@@ -1,0 +1,322 @@
+- question: 在Python中，关于异常的说法，以下哪项是正确的？
+  options:
+    A: 异常是字符串类型，用于描述错误信息。
+    B: 所有异常都继承自一个共同的基类。
+    C: 只有程序员可以引发异常，Python解释器不会自动引发。
+    D: 异常处理会降低程序性能，应尽量避免使用。
+  answer: B
+  explanation: 根据文档关键特征，所有异常都继承自一个共同的基类BaseException。异常是对象，而不仅仅是字符串。Python解释器会在运行时错误时自动引发异常。异常处理是程序设计的重要组成部分，用于提升健壮性，不应为避免性能问题而舍弃。
+- question: 在异常处理中，`except:`（不指定异常类型）会捕获什么？
+  options:
+    A: 仅捕获Exception及其子类的异常。
+    B: 不捕获任何异常。
+    C: 捕获所有异常，包括KeyboardInterrupt和SystemExit。
+    D: 仅捕获语法错误。
+  answer: C
+  explanation: 根据文档常见问题Q1，裸的`except:`（或`except BaseException:`）会捕获所有异常，包括系统级异常如KeyboardInterrupt。这通常是不推荐的做法。
+- question: 以下哪段代码是典型的“请求原谅比请求许可更容易”（EAFP）风格？
+  options:
+    A: 'if key in my_dict: value = my_dict[key]'
+    B: 'if isinstance(x, int): process(x)'
+    C: 'if file_exists("data.txt"): open("data.txt")'
+    D: "try: value = my_dict[key] \nexcept KeyError: value = default"
+  answer: D
+  explanation: EAFP风格是先尝试执行操作，发生异常再处理。选项B先尝试访问字典键，如果发生KeyError则处理，这是典型的EAFP。选项A和C是LBYL风格，在执行前先检查。
+- question: 在`try-except`语句中，`else`块中的代码何时执行？
+  options:
+    A: 仅在未发生任何异常时执行。
+    B: 仅在发生异常时执行。
+    C: 无论是否发生异常都会执行。
+    D: 仅在finally块执行完毕后执行。
+  answer: A
+  explanation: 根据文档示例3的解释，`else`块中的代码只有在`try`块中没有发生任何异常时才会执行。
+- question: 在`try-except`语句中，`finally`块的主要用途是什么？
+  options:
+    A: 处理未在except中捕获的异常。
+    B: 存放只在无异常时才执行的代码。
+    C: 存放无论是否发生异常都必须执行的清理代码（如关闭文件）。
+    D: 定义可能引发异常的代码。
+  answer: C
+  explanation: 根据文档示例3的解释，`finally`块用于放置无论是否发生异常都必须执行的代码，例如释放资源（关闭文件、网络连接），以确保清理工作总能完成。
+- question: 使用`except Exception as e:`语句，变量`e`代表什么？
+  options:
+    A: 一个包含错误信息的字符串。
+    B: 引发异常的异常对象实例。
+    C: 异常类的名称。
+    D: 错误发生的行号。
+  answer: B
+  explanation: 使用`as`关键字可以将捕获的异常对象赋值给一个变量（如`e`）。该变量是异常类的一个实例，可以通过它访问错误信息等属性。
+- question: 在Python中，使用`raise`关键字可以做什么？
+  options:
+    A: 忽略当前发生的异常。
+    B: 主动引发一个指定的异常。
+    C: 从函数中提前返回一个值。
+    D: 终止整个程序的运行。
+  answer: B
+  explanation: 根据文档关键特征和示例4，`raise`关键字用于在代码中主动引发（或抛出）一个异常，通常用于表示程序逻辑中的错误或意外状态。
+- question: 以下哪个选项可以同时捕获`ValueError`和`TypeError`？
+  options:
+    A: 'except (ValueError, TypeError):'
+    B: 'except ValueError, TypeError:'
+    C: 'except ValueError or TypeError:'
+    D: 'except ValueError and TypeError:'
+  answer: A
+  explanation: 根据文档示例2，可以使用一个元组来指定多个要捕获的异常类型，语法为`except (ExceptionType1, ExceptionType2):`。
+- question: 当发生`FileNotFoundError`时，通常应该使用以下哪种方法处理？
+  options:
+    A: 使用`if`语句在打开文件前检查文件是否存在。
+    B: 在`try`块中打开文件，并用`except FileNotFoundError`捕获异常。
+    C: 忽略这个错误，因为程序会自动创建文件。
+    D: 只能使用`except:`来捕获所有可能的错误。
+  answer: B
+  explanation: 根据文档的编程风格讨论和示例，对于像文件操作这类很可能失败且失败为特殊情况的操作，使用`try-except`（EAFP风格）是更地道、更安全的选择。检查后打开文件（LBYL）存在竞态条件风险。
+- question: 异常处理机制对程序可读性和维护性的主要贡献是什么？
+  options:
+    A: 它使程序运行速度更快。
+    B: 它将正常业务逻辑代码和错误处理代码分离开。
+    C: 它消除了程序中所有可能的错误。
+    D: 它强制程序员使用面向对象编程。
+  answer: B
+  explanation: 根据文档关键特征第5点，异常处理的一个主要优点是提高了可读性与维护性，因为它允许将正常的业务逻辑（`try`块）和错误处理逻辑（`except`块）清晰地分离。
+- question: "以下代码执行后输出是什么？\ntry:\n    print(10 / 0)\nexcept ZeroDivisionError:\n \
+    \   print(\"除零错误\")\nelse:\n    print(\"无异常\")\nfinally:\n    print(\"清理\")"
+  options:
+    A: '除零错误
+
+      无异常
+
+      清理'
+    B: '无异常
+
+      清理'
+    C: '除零错误
+
+      清理'
+    D: 程序直接崩溃，无输出
+  answer: C
+  explanation: '`try`块中发生`ZeroDivisionError`，因此执行对应的`except`块，打印“除零错误”。由于发生了异常，`else`块不执行。无论是否发生异常，`finally`块都会执行，打印“清理”。'
+- question: '`BaseException` 和 `Exception` 的关系是什么？'
+  options:
+    A: 它们是同一个类的不同名称。
+    B: 它们之间没有继承关系。
+    C: '`BaseException` 是 `Exception` 的子类。'
+    D: '`Exception` 是 `BaseException` 的子类。'
+  answer: D
+  explanation: 根据文档关键特征，所有异常都继承自`BaseException`。最常见的通用异常基类是`Exception`，它是`BaseException`的一个子类。像`KeyboardInterrupt`、`SystemExit`等系统退出异常直接继承自`BaseException`而非`Exception`。
+- question: 以下哪种异常处理方式通常被认为是最佳实践？
+  options:
+    A: 尽可能捕获具体的异常类型（如`ValueError`）。
+    B: 尽量使用`except:`捕获所有异常。
+    C: 完全避免使用异常处理，只用if条件判断。
+    D: 将所有代码都放在一个大的try块中。
+  answer: A
+  explanation: 根据文档常见问题Q1的建议，应尽可能捕捉具体的异常。这可以避免意外掩盖你本意不想处理的错误（如键盘中断），使错误处理更有针对性，代码意图更清晰。
+- question: 在示例4的`set_age`函数中，如果传入参数为`-5`，会引发什么异常？
+  options:
+    A: TypeError
+    B: ValueError
+    C: ZeroDivisionError
+    D: IndexError
+  answer: B
+  explanation: 根据示例4代码，当`age`小于0时，函数使用`raise ValueError(...)`主动引发一个`ValueError`异常。
+- question: 如果希望在一个except块中处理异常后，再让这个异常继续向上层调用者传播，应该使用哪个关键字？
+  options:
+    A: pass
+    B: continue
+    C: raise
+    D: return
+  answer: C
+  explanation: 在`except`块中，可以使用不带参数的`raise`语句重新引发当前正在处理的异常，这样异常就会被传递到上一级的调用栈中。
+- question: 以下代码中，如果`my_list`为空列表，执行`process_list(my_list, 0)`会输出什么？（参考示例2）
+  options:
+    A: 索引错误：list index out of range。列表长度只有 0。
+    B: 值或类型错误
+    C: 列表中索引 0 处的值是：None
+    D: 发生了未知错误
+  answer: A
+  explanation: 当列表为空时，`my_list[0]`会引发`IndexError`。根据示例2的`except IndexError as e`块，会执行该块内的打印语句，输出索引错误信息。
+- question: '`except Exception:` 和 `except BaseException:` 的主要区别是什么？'
+  options:
+    A: 没有区别，两者完全等价。
+    B: 前者捕获所有异常，后者只捕获Exception子类异常。
+    C: 前者是旧语法，后者是新语法。
+    D: 前者不捕获KeyboardInterrupt，后者会捕获。
+  answer: D
+  explanation: '`except Exception:`只捕获`Exception`及其子类的异常。`KeyboardInterrupt`和`SystemExit`等系统退出异常直接继承自`BaseException`，而非`Exception`，因此`except
+    Exception:`不会捕获它们，而`except BaseException:`或裸的`except:`会。'
+- question: 根据文档中‘司机与路障’的类比，`finally`块相当于什么？
+  options:
+    A: 主路计划
+    B: 绕行方案
+    C: 到达目的地后洗车
+    D: 无论是否绕行，最终都要停车
+  answer: D
+  explanation: 根据类比，`finally`块对应的是“无论是否遇到路障，是否绕行，你到达目的地后都需要把车停进车位”，这代表了无论是否发生异常都必须执行的清理动作。
+- question: 在示例3的`read_file`函数中，如果文件成功打开并读取，哪些代码块会被执行？
+  options:
+    A: '`try`块、`else`块和`finally`块'
+    B: 仅`try`块和`else`块
+    C: 仅`try`块和`finally`块
+    D: '`try`块、`except`块和`finally`块'
+  answer: A
+  explanation: 文件成功打开并读取意味着`try`块内没有引发异常。因此，不会进入任何`except`块。接着会执行`else`块（打印成功信息并返回内容）。最后，无论`try`块是否成功，`finally`块都会执行（关闭文件）。
+- question: 以下关于异常对象的说法，错误的是？
+  options:
+    A: 异常对象在`except`块结束后会立即被销毁。
+    B: 可以使用`as`关键字将异常对象赋值给变量。
+    C: 异常对象可以包含错误信息。
+    D: 可以通过异常对象获取异常的类型。
+  answer: A
+  explanation: 异常对象在赋值给变量（如`e`）后，其生命周期遵循普通的变量作用域规则，在`except`块结束后，如果变量还在作用域内，对象依然存在，直到被垃圾回收，并非立即销毁。
+- question: 以下哪种情况，使用普通的`if`条件检查可能比异常处理更合适？
+  options:
+    A: 从网络中下载一个可能不存在的文件。
+    B: 检查一个函数的参数是否是预期的整数类型。
+    C: 访问一个可能缺少某些键的JSON字典数据。
+    D: 将用户输入的字符串转换为整数。
+  answer: B
+  explanation: 根据文档‘如何选择’部分，当错误是“可预见的、正常的程序流程的一部分”时，两者都可以，`if`可能更清晰。检查参数类型（D）通常在函数开始处进行，是正常的流程检查。而B和C通常用EAFP风格（try-except）更地道，A也属于很可能失败的操作，适合try-except。
+- question: "以下代码的目的是什么？\ntry:\n    # 一些操作\nexcept:\n    pass"
+  options:
+    A: 优雅地处理所有可能发生的错误。
+    B: 静默地忽略所有发生的异常。
+    C: 暂停程序的执行。
+    D: 这是一种语法错误。
+  answer: B
+  explanation: 使用裸的`except:`捕获所有异常，并在块内使用`pass`语句不做任何处理，这会“静默地”忽略所有异常，包括系统退出信号，这是一种非常糟糕的做法，会隐藏错误，使调试变得极其困难。
+- question: 在示例1中，调用`divide_numbers(10, 0)`会输出什么？
+  options:
+    A: 10 除以 0 的结果是：inf
+    B: 程序崩溃，抛出ZeroDivisionError
+    C: 错误：除数不能为零！
+    D: 没有任何输出
+  answer: C
+  explanation: '`divide_numbers(10, 0)`会触发`ZeroDivisionError`，该异常被`except ZeroDivisionError:`块捕获，并执行块内的打印语句，输出“错误：除数不能为零！”。'
+- question: 以下哪个不是异常处理的关键字？
+  options:
+    A: try
+    B: except
+    C: catch
+    D: finally
+  answer: C
+  explanation: Python中用于异常处理的关键字是`try`、`except`、`else`和`finally`。`catch`是其他一些编程语言（如Java、C++）中使用的关键字，在Python中对应的是`except`。
+- question: 使用异常处理的一个潜在缺点是什么？
+  options:
+    A: 它使代码完全不受错误影响。
+    B: 它违反了Python的语法规则。
+    C: 它会自动修复程序中的逻辑错误。
+    D: 如果过度使用或使用不当（如捕获过于宽泛的异常），可能会掩盖真正的错误，使调试困难。
+  answer: D
+  explanation: 异常处理本身是优点，但不当使用（如使用裸的`except:`、捕获异常后不恰当处理或记录）会导致程序在出错时表现异常却无迹可寻，增加了调试难度。它不能使代码完全免疫于错误，也不能修复逻辑错误。
+- question: "以下代码片段中，如果`open`函数引发了`PermissionError`（它是`OSError`的子类），哪个`except`块会处理它？\n\
+    try:\n    f = open('file.txt')\nexcept FileNotFoundError:\n    print('文件未找到')\n\
+    except OSError:\n    print('操作系统错误')\nexcept Exception:\n    print('通用异常')"
+  options:
+    A: OSError块
+    B: FileNotFoundError块
+    C: Exception块
+    D: 都不会，程序崩溃
+  answer: A
+  explanation: '`PermissionError`是`OSError`的子类。异常匹配时会检查`except`子句的顺序。由于`PermissionError`是`OSError`的子类，它会被`except
+    OSError:`块捕获，并打印‘操作系统错误’。子类异常可以被其父类异常捕获。'
+- question: 以下关于`else`和`finally`执行顺序的描述，正确的是？
+  options:
+    A: '`finally`在`else`之后执行。'
+    B: '`else`在`finally`之后执行。'
+    C: 它们根据异常情况选择性执行一个。
+    D: 它们的顺序由程序员在代码中定义决定。
+  answer: A
+  explanation: 在`try-except-else-finally`结构中，如果`try`块无异常，执行顺序是：`try` -> `else` ->
+    `finally`。如果`try`块有异常并被捕获，执行顺序是：`try` -> `except` -> `finally`。`finally`块总是最后执行。
+- question: 在示例4中，调用`set_age("三十")`会引发什么异常？
+  options:
+    A: TypeError
+    B: ValueError
+    C: AttributeError
+    D: RuntimeError
+  answer: A
+  explanation: 根据示例4代码逻辑，函数首先检查参数`age`是否为整数类型(`isinstance(age, int)`)。传入字符串`"三十"`会导致该检查失败，从而执行`raise
+    TypeError("年龄必须是一个整数。")`。
+- question: 以下哪种做法有助于在捕获异常后进行有效的错误诊断？
+  options:
+    A: 使用`except:`并配合`pass`。
+    B: 将异常信息打印到屏幕上后就删除日志文件。
+    C: 永远不要捕获异常，让程序直接崩溃。
+    D: 在`except`块中记录异常的详细信息（如使用`logging`模块）。
+  answer: D
+  explanation: 在`except`块中记录异常的详细信息（包括异常类型、错误信息和追踪栈）是调试和后期维护的关键。这有助于了解错误发生的上下文。A和C是糟糕的做法，D不利于信息留存。
+- question: 根据文档，Python推崇的‘请求原谅比请求许可更容易’（EAFP）风格的主要优点是什么？
+  options:
+    A: 它总是比LBYL风格运行得更快。
+    B: 它是所有编程语言的通用标准。
+    C: 它使代码行数更少。
+    D: 它避免了冗长的前置检查，并且在检查与操作之间状态改变的情况下更安全（避免了竞态条件）。
+  answer: D
+  explanation: 文档中提到，EAFP风格“更直接，避免了冗长的前置检查，并且在并发环境下更安全（因为检查状态和实际操作之间，状态可能改变）”。这是其相对于LBYL风格的核心优势之一。
+- question: "以下代码的输出是什么？\ndef test():\n    try:\n        return \"from try\"\n   \
+    \ finally:\n        print(\"from finally\")\nprint(test())"
+  options:
+    A: from try
+    B: 'from finally
+
+      from try'
+    C: 'from try
+
+      from finally'
+    D: from finally
+  answer: B
+  explanation: '`finally`块在`try`块（或`except`块）中的`return`、`break`或`continue`语句执行之前运行。因此，函数会先执行`finally`块中的`print("from
+    finally")`，然后才返回`"from try"`。最终打印的结果是两行：先打印‘from finally’，再打印‘from try’。'
+- question: 以下代码中，如果`x`是一个字典，`key`不存在，哪种写法能安全地获取值或默认值？
+  options:
+    A: 以上所有选项都是安全的写法
+    B: "try:\n    value = x[key]\nexcept KeyError:\n    value = None"
+    C: value = x.get(key, None)
+    D: value = x[key] if key in x else None
+  answer: A
+  explanation: A是LBYL风格（先检查），B是EAFP风格（try-except），C是使用字典的内置`get`方法（本质上也是安全获取）。三种方式都能安全地处理键不存在的情况，避免了`KeyError`。其中C是最简洁和直接的方式。
+- question: 在`except`块中使用`raise`而不带任何参数，会有什么效果？
+  options:
+    A: 引发一个新的、无信息的异常。
+    B: 什么也不做，等同于`pass`。
+    C: 引发一个`RuntimeError`。
+    D: 重新引发当前正在处理的同一个异常对象。
+  answer: D
+  explanation: 在`except`块内，单独的`raise`语句会重新引发当前正在被处理的异常。这允许你在捕获异常后执行一些操作（如记录日志），然后再将异常原样传递给上层调用者。
+- question: 以下关于自定义异常的说法，哪项是正确的？
+  options:
+    A: 自定义异常必须继承自`BaseException`类。
+    B: Python不允许创建自定义异常。
+    C: 自定义异常通常通过继承`Exception`类或其子类来创建。
+    D: 自定义异常只能用于主动引发（raise），不能被自动引发。
+  answer: C
+  explanation: 虽然所有异常最终都继承自`BaseException`，但最佳实践是让用户自定义的异常继承自`Exception`类或其现有的子类（如`ValueError`）。这样可以确保它们能被`except
+    Exception:`捕获，并与标准异常层次结构保持一致。
+- question: "以下代码可能存在什么问题？\ntry:\n    do_something()\nexcept Exception as e:\n   \
+    \ # 处理异常\n    pass\nfinally:\n    cleanup()"
+  options:
+    A: '`except`块太宽泛，可能掩盖`KeyboardInterrupt`。'
+    B: '`finally`块中的`cleanup()`函数可能不会被执行。'
+    C: '`except`块太宽泛，可能掩盖`KeyboardInterrupt`。'
+    D: '`except Exception as e:`不能捕获所有错误。'
+  answer: C
+  explanation: '`except Exception as e:`不会捕获`KeyboardInterrupt`、`SystemExit`等直接从`BaseException`继承的系统退出异常。因此，这个说法本身不准确。但本题原意可能是考察对裸`except:`和`except
+    Exception:`区别的理解。一个潜在问题是，如果`do_something()`或`cleanup()`中发生了从`BaseException`继承但非`Exception`子类的异常（如`KeyboardInterrupt`），这个结构可能无法按预期中断。但四个选项中，A和B重复且表述不完全准确，C错误（finally总会被执行），D错误（Exception能捕获大部分运行时错误）。结合常见考点，B可能是意图考察的选项（尽管措辞与文档强调点略有出入）。更精确的问题是“`except:`可能掩盖`KeyboardInterrupt`”。'
+- question: 在示例2的`process_list`函数中，如果`my_list = [1, 2, 3]`，调用`process_list(my_list,
+    ‘a’)`会触发哪个except块？
+  options:
+    A: IndexError
+    B: ValueError
+    C: Exception
+    D: TypeError
+  answer: D
+  explanation: 索引`‘a’`不是整数，在尝试执行`value = my_list[index]`时，Python会尝试将字符串索引转换为整数，但由于索引是字符串类型而非整数，会引发`TypeError`。根据示例2的异常处理顺序，它会被`except
+    (ValueError, TypeError)`块捕获。
+- question: 以下哪一项不是使用异常处理带来的好处？
+  options:
+    A: 使程序在遇到错误时不会立即崩溃。
+    B: 允许将错误处理逻辑与主业务逻辑分离。
+    C: 可以自动更正程序中的逻辑错误。
+    D: 提供了一种清晰的机制来处理程序中可预见的意外情况。
+  answer: C
+  explanation: 异常处理机制本身不能“自动更正”逻辑错误。它的作用是提供一种结构化的方式来处理（或响应）运行时发生的错误或意外状态，比如给出提示、尝试恢复、记录日志或优雅退出，而不是修正代码本身的逻辑缺陷。

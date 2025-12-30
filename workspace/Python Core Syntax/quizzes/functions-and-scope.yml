@@ -1,0 +1,245 @@
+- question: 在 Python 中，函数的主要作用是什么？
+  options:
+    A: 封装可重用的代码块，执行特定任务
+    B: 用于定义模块
+    C: 仅用于数学计算
+    D: 创建新的数据类型
+  answer: A
+  explanation: 函数是一段封装好的、可重复使用的代码块，用于执行特定任务，这是其核心作用。
+- question: Python 中使用哪个关键字来定义函数？
+  options:
+    A: def
+    B: function
+    C: func
+    D: define
+  answer: A
+  explanation: 在 Python 中，使用 `def` 关键字来定义函数。
+- question: 根据文档，Python 变量查找遵循的 L->E->G->B 规则中，‘E’ 代表什么？
+  options:
+    A: External（外部）
+    B: Exception（异常）
+    C: Enclosing（嵌套）
+    D: End（结束）
+  answer: C
+  explanation: L->E->G->B 分别代表 Local（局部）、Enclosing（嵌套）、Global（全局）、Built-in（内置）。
+- question: 如果一个变量在函数内部定义，它的作用域是什么？
+  options:
+    A: 全局作用域
+    B: 内置作用域
+    C: 嵌套作用域
+    D: 局部作用域
+  answer: D
+  explanation: 在函数内部定义的变量属于该函数的局部作用域，仅在该函数内有效。
+- question: 下列哪个选项正确描述了函数参数和返回值的作用？
+  options:
+    A: 参数是内部变量，返回值用于终止函数
+    B: 参数是函数接收外部数据的入口，返回值是函数执行后返回的结果
+    C: 参数和返回值都是可选的，没有实际用途
+    D: 参数用于输出，返回值用于输入
+  answer: B
+  explanation: 参数是函数接收外部数据的‘入口’；返回值是函数执行后返回给调用者的结果。
+- question: 在文档的公司类比中，‘局部作用域’ 最类似于什么？
+  options:
+    A: 公司公告栏
+    B: 员工私人办公桌抽屉
+    C: 项目组共享白板
+    D: 国家法律法规
+  answer: B
+  explanation: 局部作用域类比为每个员工自己办公桌抽屉里的私人笔记，只有自己能看到（访问）。
+- question: 在 Python 中，函数内部可以直接做以下哪件事？
+  options:
+    A: 修改全局变量的值而无需声明
+    B: 访问内置函数（如 print）
+    C: 直接访问并修改另一个不相关函数的局部变量
+    D: 访问调用它的函数内部的局部变量
+  answer: B
+  explanation: 内置作用域在任何地方都可用，包括函数内部。要修改全局变量需要使用 `global` 关键字；无法直接访问其他不相关函数的局部变量。
+- question: 以下代码运行后，`print(x)` 的输出是什么？`x = 10\ndef foo():\n    x = 20\nfoo()\nprint(x)`
+  options:
+    A: 会报错
+    B: '20'
+    C: '10'
+    D: None
+  answer: C
+  explanation: 函数 `foo` 内部的 `x = 20` 创建了一个新的局部变量 `x`，并未修改全局变量 `x`。因此全局的 `x` 仍然是10。
+- question: 要在一个函数内部修改全局变量的值，必须使用什么关键字？
+  options:
+    A: nonlocal
+    B: var
+    C: external
+    D: global
+  answer: D
+  explanation: '`global` 关键字用于声明函数内要操作的是全局作用域的变量，从而允许修改它。'
+- question: 在嵌套函数中，内层函数想要修改外层函数（非全局）的变量，需要使用什么关键字？
+  options:
+    A: nonlocal
+    B: outer
+    C: global
+    D: enclosing
+  answer: A
+  explanation: '`nonlocal` 关键字用于在嵌套函数中声明要操作的是外层（非全局）函数作用域的变量。'
+- question: 根据文档，函数的主要特征不包括以下哪一项？
+  options:
+    A: 封装性
+    B: 自动并行执行
+    C: 可重用性
+    D: 可以接收参数和返回值
+  answer: B
+  explanation: 函数的特征包括封装性、可重用性以及可以接收参数和返回值，但它不会自动并行执行。
+- question: 当 Python 解释器遇到一个变量名时，默认的查找顺序是什么？
+  options:
+    A: G->E->L->B
+    B: B->G->E->L
+    C: L->E->G->B
+    D: E->L->G->B
+  answer: C
+  explanation: Python 遵循 LEGB 规则查找变量：Local（局部）、Enclosing（嵌套）、Global（全局）、Built-in（内置）。
+- question: 关于文档示例代码中的 `inner_function`，以下说法正确的是？
+  options:
+    A: 它能直接修改 `outer_local_var` 的值
+    B: 它不能访问 `outer_local_var`
+    C: 它可以访问 `outer_local_var` 和 `GLOBAL_VAR`
+    D: 它可以访问 `outer_local_var` 但不能访问 `GLOBAL_VAR`
+  answer: C
+  explanation: 根据嵌套作用域规则，内层函数可以访问外层函数的变量（`outer_local_var`）和全局变量（`GLOBAL_VAR`）。但直接赋值
+    `outer_local_var = ...` 会创建新的局部变量而非修改外层变量。
+- question: 在函数定义中，`return` 语句的作用是什么？
+  options:
+    A: 结束函数并可选地将一个值返回给调用者
+    B: 打印结果到屏幕
+    C: 从循环中跳出
+    D: 声明一个全局变量
+  answer: A
+  explanation: '`return` 语句用于结束函数的执行，并可选地将一个值（或表达式结果）传递回函数的调用者。'
+- question: 根据‘闭包’的定义，以下哪个描述最准确？
+  options:
+    A: 一个没有参数的函数
+    B: 一个导入其他模块的函数
+    C: 一个嵌套函数，它记住了其外层函数作用域中的变量
+    D: 一个用 `global` 关键字的函数
+  answer: C
+  explanation: 闭包是指一个嵌套函数，它能够访问并‘记住’其外层函数作用域中的变量，即使外层函数已经执行完毕。
+- question: '观察代码：`def func(): pass\nresult = func()\nprint(result)` 输出是什么？'
+  options:
+    A: None
+    B: pass
+    C: 会报错
+    D: '0'
+  answer: A
+  explanation: 函数 `func` 没有显式的 `return` 语句，因此默认返回 `None`。`result` 的值就是 `None`，打印输出为
+    `None`。
+- question: 下列哪个作用域的变量，其‘生命周期’与整个 Python 脚本的运行周期相同？
+  options:
+    A: 局部作用域
+    B: 嵌套作用域
+    C: 函数参数作用域
+    D: 全局作用域
+  answer: D
+  explanation: 全局作用域中定义的变量在模块被加载时创建，通常在整个脚本运行期间都存在，除非被显式删除。
+- question: 在函数内部，语句 `x += 1` 对全局变量 `x` 有何影响？
+  options:
+    A: 总是能成功修改全局变量 `x`
+    B: 总是创建一个新的局部变量 `x`
+    C: 如果函数内使用了 `global x`，则修改全局变量；否则创建一个新的局部变量 `x`
+    D: 会报错，因为 `x` 未定义
+  answer: C
+  explanation: 如果没有使用 `global` 声明，`x += 1`（等同于 `x = x + 1`）会在函数内创建一个新的局部变量 `x`，而不会影响全局变量。使用
+    `global x` 后，才会修改全局变量。
+- question: 文档中的 `calculate_area` 函数，其内部变量 `area` 属于什么作用域？
+  options:
+    A: 全局作用域
+    B: 局部作用域
+    C: 嵌套作用域
+    D: 内置作用域
+  answer: B
+  explanation: 在函数 `calculate_area` 内部定义的变量 `area` 是该函数的局部变量，属于局部作用域。
+- question: 以下关于 `nonlocal` 关键字的说法，哪一项是错误的？
+  options:
+    A: 它可以在任何函数中使用
+    B: 它不能用于修改全局变量
+    C: 它用于修改嵌套作用域（外层函数）中的变量
+    D: 它有助于创建闭包
+  answer: A
+  explanation: '`nonlocal` 只能用于嵌套函数（即有外层函数的函数）内部，用来声明修改外层（非全局）的变量。在顶层函数中使用会报错。'
+- question: 根据代码示例，`outer_function` 内部的 `print(inner_local_var)` 语句会如何？
+  options:
+    A: 正常打印内层函数的局部变量
+    B: 因为 `inner_local_var` 是全局变量，所以可以打印
+    C: 打印 `None`
+    D: 引发 NameError，因为外层无法访问内层的局部变量
+  answer: D
+  explanation: 变量 `inner_local_var` 是在 `inner_function` 内部定义的局部变量，其作用域仅限于该内层函数。外层函数
+    `outer_function` 无法访问它，尝试访问会引发 NameError。
+- question: 函数定义 `def greet(name=‘World’):` 中的 `‘World’` 是什么？
+  options:
+    A: 位置参数
+    B: 关键字参数
+    C: 返回值
+    D: 默认参数值
+  answer: D
+  explanation: 在函数定义中，为参数 `name` 指定的 `‘World’` 是它的默认值。如果调用函数时没有为 `name` 提供实参，它将使用这个默认值。
+- question: Python 内置作用域包含了什么？
+  options:
+    A: 当前文件定义的所有函数
+    B: 全局变量
+    C: 所有导入模块中的函数
+    D: 像 `print` 和 `len` 这样的内置函数和异常
+  answer: D
+  explanation: 内置作用域包含了 Python 内置的函数、异常和关键字（例如 `print`, `len`, `NameError`），它们在解释器启动时就已加载，任何地方都可用。
+- question: 在一个没有嵌套的函数内部，可以访问哪种‘非局部’变量？（假设没有使用 `global` 声明）
+  options:
+    A: 另一个不相关函数的局部变量
+    B: 全局变量和内置变量
+    C: 它自己的局部变量
+    D: 外层函数的变量
+  answer: B
+  explanation: 在一个没有嵌套的普通函数内部，如果不使用 `global`，则只能访问其自身的局部变量、全局变量以及内置变量（如 `print`）。它没有外层函数（E作用域），也无法访问其他函数的局部变量。
+- question: 根据文档，使用 `global` 关键字的主要目的是什么？
+  options:
+    A: 声明函数内要读取或修改的是全局作用域的变量
+    B: 在函数内部创建一个新的全局变量
+    C: 导入一个模块
+    D: 将局部变量变为嵌套变量
+  answer: A
+  explanation: '`global` 关键字用于在函数内部声明，后续对指定变量的引用和赋值操作，针对的是全局作用域中的那个变量，而不是创建一个新的局部变量。'
+- question: 代码 `times_two = make_multiplier(2)` 执行后，`times_two` 是什么？
+  options:
+    A: 一个整数，值为 2
+    B: 一个全局变量
+    C: 一个闭包函数，记住了 `factor=2`
+    D: 一个字符串
+  answer: C
+  explanation: '`make_multiplier(2)` 调用返回了内层函数 `multiplier`，该函数是一个闭包，它‘记住’了外层变量 `factor`
+    的值为 2。`times_two` 就是这个闭包函数。'
+- question: 关于函数调用 `result = calculate_area(5, 3)`，以下描述错误的是？
+  options:
+    A: '`5` 和 `3` 是传递给函数的实参'
+    B: '`length` 和 `width` 是函数的形参'
+    C: '`result` 变量存储了函数的返回值'
+    D: '`area` 变量在函数调用结束后依然可以在全局访问'
+  answer: D
+  explanation: '`area` 是函数 `calculate_area` 内部的局部变量，其生命周期仅限于函数执行期间。函数调用结束后，该变量就被销毁，无法在全局或其他地方访问。'
+- question: Python 中，为什么说函数提高了代码的‘可重用性’？
+  options:
+    A: 因为函数定义后，可以通过多次调用来执行相同操作，无需重复编写相同代码
+    B: 因为函数运行速度更快
+    C: 因为函数必须很短
+    D: 因为函数可以自动优化算法
+  answer: A
+  explanation: 可重用性是函数的核心特征之一。将特定功能的代码封装成函数后，可以在程序的不同位置多次调用它，从而避免了代码重复，提高了开发效率。
+- question: 在 LEGB 查找规则中，如果局部作用域（L）中找到了变量名，会怎样？
+  options:
+    A: 继续去嵌套作用域（E）查找
+    B: 直接使用该局部变量，停止查找
+    C: 忽略它，去全局作用域（G）查找
+    D: 报错
+  answer: B
+  explanation: LEGB 规则是自内向外逐级查找的。首先在局部作用域（L）中查找，如果找到，就立即使用它，查找过程停止。
+- question: 根据文档中的‘常见问题’，解决‘函数内修改全局变量无效’问题的关键是什么？
+  options:
+    A: 将全局变量作为参数传入函数
+    B: 在函数内部使用 `global` 关键字声明要修改的变量
+    C: 在函数外部重新赋值
+    D: 使用 `return` 语句返回修改后的值
+  answer: B
+  explanation: 在函数内部，若想对全局变量进行赋值修改，必须先用 `global` 关键字声明该变量引用的是全局作用域中的变量，否则 Python 会默认创建一个同名的局部变量。

@@ -1,0 +1,455 @@
+{
+  "concept": "Python Core Syntax/Error and Exception Handling",
+  "concept_slug": "error-and-exception-handling",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:44:50.451529",
+  "total_questions": 37,
+  "correct_count": 37,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在Python中，关于异常的说法，以下哪项是正确的？",
+      "options": [
+        "异常是字符串类型，用于描述错误信息。",
+        "所有异常都继承自一个共同的基类。",
+        "只有程序员可以引发异常，Python解释器不会自动引发。",
+        "异常处理会降低程序性能，应尽量避免使用。"
+      ],
+      "user_answer": "所有异常都继承自一个共同的基类。",
+      "correct_answer": "所有异常都继承自一个共同的基类。",
+      "is_correct": true
+    },
+    {
+      "question": "在异常处理中，`except:`（不指定异常类型）会捕获什么？",
+      "options": [
+        "仅捕获Exception及其子类的异常。",
+        "不捕获任何异常。",
+        "捕获所有异常，包括KeyboardInterrupt和SystemExit。",
+        "仅捕获语法错误。"
+      ],
+      "user_answer": "捕获所有异常，包括KeyboardInterrupt和SystemExit。",
+      "correct_answer": "捕获所有异常，包括KeyboardInterrupt和SystemExit。",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码是典型的“请求原谅比请求许可更容易”（EAFP）风格？",
+      "options": [
+        "if key in my_dict: value = my_dict[key]",
+        "if isinstance(x, int): process(x)",
+        "if file_exists(\"data.txt\"): open(\"data.txt\")",
+        "try: value = my_dict[key] \nexcept KeyError: value = default"
+      ],
+      "user_answer": "try: value = my_dict[key] \nexcept KeyError: value = default",
+      "correct_answer": "try: value = my_dict[key] \nexcept KeyError: value = default",
+      "is_correct": true
+    },
+    {
+      "question": "在`try-except`语句中，`else`块中的代码何时执行？",
+      "options": [
+        "仅在未发生任何异常时执行。",
+        "仅在发生异常时执行。",
+        "无论是否发生异常都会执行。",
+        "仅在finally块执行完毕后执行。"
+      ],
+      "user_answer": "仅在未发生任何异常时执行。",
+      "correct_answer": "仅在未发生任何异常时执行。",
+      "is_correct": true
+    },
+    {
+      "question": "在`try-except`语句中，`finally`块的主要用途是什么？",
+      "options": [
+        "处理未在except中捕获的异常。",
+        "存放只在无异常时才执行的代码。",
+        "存放无论是否发生异常都必须执行的清理代码（如关闭文件）。",
+        "定义可能引发异常的代码。"
+      ],
+      "user_answer": "存放无论是否发生异常都必须执行的清理代码（如关闭文件）。",
+      "correct_answer": "存放无论是否发生异常都必须执行的清理代码（如关闭文件）。",
+      "is_correct": true
+    },
+    {
+      "question": "使用`except Exception as e:`语句，变量`e`代表什么？",
+      "options": [
+        "一个包含错误信息的字符串。",
+        "引发异常的异常对象实例。",
+        "异常类的名称。",
+        "错误发生的行号。"
+      ],
+      "user_answer": "引发异常的异常对象实例。",
+      "correct_answer": "引发异常的异常对象实例。",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用`raise`关键字可以做什么？",
+      "options": [
+        "忽略当前发生的异常。",
+        "主动引发一个指定的异常。",
+        "从函数中提前返回一个值。",
+        "终止整个程序的运行。"
+      ],
+      "user_answer": "主动引发一个指定的异常。",
+      "correct_answer": "主动引发一个指定的异常。",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个选项可以同时捕获`ValueError`和`TypeError`？",
+      "options": [
+        "except (ValueError, TypeError):",
+        "except ValueError, TypeError:",
+        "except ValueError or TypeError:",
+        "except ValueError and TypeError:"
+      ],
+      "user_answer": "except (ValueError, TypeError):",
+      "correct_answer": "except (ValueError, TypeError):",
+      "is_correct": true
+    },
+    {
+      "question": "当发生`FileNotFoundError`时，通常应该使用以下哪种方法处理？",
+      "options": [
+        "使用`if`语句在打开文件前检查文件是否存在。",
+        "在`try`块中打开文件，并用`except FileNotFoundError`捕获异常。",
+        "忽略这个错误，因为程序会自动创建文件。",
+        "只能使用`except:`来捕获所有可能的错误。"
+      ],
+      "user_answer": "在`try`块中打开文件，并用`except FileNotFoundError`捕获异常。",
+      "correct_answer": "在`try`块中打开文件，并用`except FileNotFoundError`捕获异常。",
+      "is_correct": true
+    },
+    {
+      "question": "异常处理机制对程序可读性和维护性的主要贡献是什么？",
+      "options": [
+        "它使程序运行速度更快。",
+        "它将正常业务逻辑代码和错误处理代码分离开。",
+        "它消除了程序中所有可能的错误。",
+        "它强制程序员使用面向对象编程。"
+      ],
+      "user_answer": "它将正常业务逻辑代码和错误处理代码分离开。",
+      "correct_answer": "它将正常业务逻辑代码和错误处理代码分离开。",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码执行后输出是什么？\ntry:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"除零错误\")\nelse:\n    print(\"无异常\")\nfinally:\n    print(\"清理\")",
+      "options": [
+        "除零错误\n无异常\n清理",
+        "无异常\n清理",
+        "除零错误\n清理",
+        "程序直接崩溃，无输出"
+      ],
+      "user_answer": "除零错误\n清理",
+      "correct_answer": "除零错误\n清理",
+      "is_correct": true
+    },
+    {
+      "question": "`BaseException` 和 `Exception` 的关系是什么？",
+      "options": [
+        "它们是同一个类的不同名称。",
+        "它们之间没有继承关系。",
+        "`BaseException` 是 `Exception` 的子类。",
+        "`Exception` 是 `BaseException` 的子类。"
+      ],
+      "user_answer": "`Exception` 是 `BaseException` 的子类。",
+      "correct_answer": "`Exception` 是 `BaseException` 的子类。",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种异常处理方式通常被认为是最佳实践？",
+      "options": [
+        "尽可能捕获具体的异常类型（如`ValueError`）。",
+        "尽量使用`except:`捕获所有异常。",
+        "完全避免使用异常处理，只用if条件判断。",
+        "将所有代码都放在一个大的try块中。"
+      ],
+      "user_answer": "尽可能捕获具体的异常类型（如`ValueError`）。",
+      "correct_answer": "尽可能捕获具体的异常类型（如`ValueError`）。",
+      "is_correct": true
+    },
+    {
+      "question": "在示例4的`set_age`函数中，如果传入参数为`-5`，会引发什么异常？",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "ZeroDivisionError",
+        "IndexError"
+      ],
+      "user_answer": "ValueError",
+      "correct_answer": "ValueError",
+      "is_correct": true
+    },
+    {
+      "question": "如果希望在一个except块中处理异常后，再让这个异常继续向上层调用者传播，应该使用哪个关键字？",
+      "options": [
+        "pass",
+        "continue",
+        "raise",
+        "return"
+      ],
+      "user_answer": "raise",
+      "correct_answer": "raise",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码中，如果`my_list`为空列表，执行`process_list(my_list, 0)`会输出什么？（参考示例2）",
+      "options": [
+        "索引错误：list index out of range。列表长度只有 0。",
+        "值或类型错误",
+        "列表中索引 0 处的值是：None",
+        "发生了未知错误"
+      ],
+      "user_answer": "索引错误：list index out of range。列表长度只有 0。",
+      "correct_answer": "索引错误：list index out of range。列表长度只有 0。",
+      "is_correct": true
+    },
+    {
+      "question": "`except Exception:` 和 `except BaseException:` 的主要区别是什么？",
+      "options": [
+        "没有区别，两者完全等价。",
+        "前者捕获所有异常，后者只捕获Exception子类异常。",
+        "前者是旧语法，后者是新语法。",
+        "前者不捕获KeyboardInterrupt，后者会捕获。"
+      ],
+      "user_answer": "前者不捕获KeyboardInterrupt，后者会捕获。",
+      "correct_answer": "前者不捕获KeyboardInterrupt，后者会捕获。",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中‘司机与路障’的类比，`finally`块相当于什么？",
+      "options": [
+        "主路计划",
+        "绕行方案",
+        "到达目的地后洗车",
+        "无论是否绕行，最终都要停车"
+      ],
+      "user_answer": "无论是否绕行，最终都要停车",
+      "correct_answer": "无论是否绕行，最终都要停车",
+      "is_correct": true
+    },
+    {
+      "question": "在示例3的`read_file`函数中，如果文件成功打开并读取，哪些代码块会被执行？",
+      "options": [
+        "`try`块、`else`块和`finally`块",
+        "仅`try`块和`else`块",
+        "仅`try`块和`finally`块",
+        "`try`块、`except`块和`finally`块"
+      ],
+      "user_answer": "`try`块、`else`块和`finally`块",
+      "correct_answer": "`try`块、`else`块和`finally`块",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于异常对象的说法，错误的是？",
+      "options": [
+        "异常对象在`except`块结束后会立即被销毁。",
+        "可以使用`as`关键字将异常对象赋值给变量。",
+        "异常对象可以包含错误信息。",
+        "可以通过异常对象获取异常的类型。"
+      ],
+      "user_answer": "异常对象在`except`块结束后会立即被销毁。",
+      "correct_answer": "异常对象在`except`块结束后会立即被销毁。",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种情况，使用普通的`if`条件检查可能比异常处理更合适？",
+      "options": [
+        "从网络中下载一个可能不存在的文件。",
+        "检查一个函数的参数是否是预期的整数类型。",
+        "访问一个可能缺少某些键的JSON字典数据。",
+        "将用户输入的字符串转换为整数。"
+      ],
+      "user_answer": "检查一个函数的参数是否是预期的整数类型。",
+      "correct_answer": "检查一个函数的参数是否是预期的整数类型。",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码的目的是什么？\ntry:\n    # 一些操作\nexcept:\n    pass",
+      "options": [
+        "优雅地处理所有可能发生的错误。",
+        "静默地忽略所有发生的异常。",
+        "暂停程序的执行。",
+        "这是一种语法错误。"
+      ],
+      "user_answer": "静默地忽略所有发生的异常。",
+      "correct_answer": "静默地忽略所有发生的异常。",
+      "is_correct": true
+    },
+    {
+      "question": "在示例1中，调用`divide_numbers(10, 0)`会输出什么？",
+      "options": [
+        "10 除以 0 的结果是：inf",
+        "程序崩溃，抛出ZeroDivisionError",
+        "错误：除数不能为零！",
+        "没有任何输出"
+      ],
+      "user_answer": "错误：除数不能为零！",
+      "correct_answer": "错误：除数不能为零！",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个不是异常处理的关键字？",
+      "options": [
+        "try",
+        "except",
+        "catch",
+        "finally"
+      ],
+      "user_answer": "catch",
+      "correct_answer": "catch",
+      "is_correct": true
+    },
+    {
+      "question": "使用异常处理的一个潜在缺点是什么？",
+      "options": [
+        "它使代码完全不受错误影响。",
+        "它违反了Python的语法规则。",
+        "它会自动修复程序中的逻辑错误。",
+        "如果过度使用或使用不当（如捕获过于宽泛的异常），可能会掩盖真正的错误，使调试困难。"
+      ],
+      "user_answer": "如果过度使用或使用不当（如捕获过于宽泛的异常），可能会掩盖真正的错误，使调试困难。",
+      "correct_answer": "如果过度使用或使用不当（如捕获过于宽泛的异常），可能会掩盖真正的错误，使调试困难。",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码片段中，如果`open`函数引发了`PermissionError`（它是`OSError`的子类），哪个`except`块会处理它？\ntry:\n    f = open('file.txt')\nexcept FileNotFoundError:\n    print('文件未找到')\nexcept OSError:\n    print('操作系统错误')\nexcept Exception:\n    print('通用异常')",
+      "options": [
+        "OSError块",
+        "FileNotFoundError块",
+        "Exception块",
+        "都不会，程序崩溃"
+      ],
+      "user_answer": "OSError块",
+      "correct_answer": "OSError块",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于`else`和`finally`执行顺序的描述，正确的是？",
+      "options": [
+        "`finally`在`else`之后执行。",
+        "`else`在`finally`之后执行。",
+        "它们根据异常情况选择性执行一个。",
+        "它们的顺序由程序员在代码中定义决定。"
+      ],
+      "user_answer": "`finally`在`else`之后执行。",
+      "correct_answer": "`finally`在`else`之后执行。",
+      "is_correct": true
+    },
+    {
+      "question": "在示例4中，调用`set_age(\"三十\")`会引发什么异常？",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "AttributeError",
+        "RuntimeError"
+      ],
+      "user_answer": "TypeError",
+      "correct_answer": "TypeError",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种做法有助于在捕获异常后进行有效的错误诊断？",
+      "options": [
+        "使用`except:`并配合`pass`。",
+        "将异常信息打印到屏幕上后就删除日志文件。",
+        "永远不要捕获异常，让程序直接崩溃。",
+        "在`except`块中记录异常的详细信息（如使用`logging`模块）。"
+      ],
+      "user_answer": "在`except`块中记录异常的详细信息（如使用`logging`模块）。",
+      "correct_answer": "在`except`块中记录异常的详细信息（如使用`logging`模块）。",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档，Python推崇的‘请求原谅比请求许可更容易’（EAFP）风格的主要优点是什么？",
+      "options": [
+        "它总是比LBYL风格运行得更快。",
+        "它是所有编程语言的通用标准。",
+        "它使代码行数更少。",
+        "它避免了冗长的前置检查，并且在检查与操作之间状态改变的情况下更安全（避免了竞态条件）。"
+      ],
+      "user_answer": "它避免了冗长的前置检查，并且在检查与操作之间状态改变的情况下更安全（避免了竞态条件）。",
+      "correct_answer": "它避免了冗长的前置检查，并且在检查与操作之间状态改变的情况下更安全（避免了竞态条件）。",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码的输出是什么？\ndef test():\n    try:\n        return \"from try\"\n    finally:\n        print(\"from finally\")\nprint(test())",
+      "options": [
+        "from try",
+        "from finally\nfrom try",
+        "from try\nfrom finally",
+        "from finally"
+      ],
+      "user_answer": "from finally\nfrom try",
+      "correct_answer": "from finally\nfrom try",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码中，如果`x`是一个字典，`key`不存在，哪种写法能安全地获取值或默认值？",
+      "options": [
+        "以上所有选项都是安全的写法",
+        "try:\n    value = x[key]\nexcept KeyError:\n    value = None",
+        "value = x.get(key, None)",
+        "value = x[key] if key in x else None"
+      ],
+      "user_answer": "以上所有选项都是安全的写法",
+      "correct_answer": "以上所有选项都是安全的写法",
+      "is_correct": true
+    },
+    {
+      "question": "在`except`块中使用`raise`而不带任何参数，会有什么效果？",
+      "options": [
+        "引发一个新的、无信息的异常。",
+        "什么也不做，等同于`pass`。",
+        "引发一个`RuntimeError`。",
+        "重新引发当前正在处理的同一个异常对象。"
+      ],
+      "user_answer": "重新引发当前正在处理的同一个异常对象。",
+      "correct_answer": "重新引发当前正在处理的同一个异常对象。",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于自定义异常的说法，哪项是正确的？",
+      "options": [
+        "自定义异常必须继承自`BaseException`类。",
+        "Python不允许创建自定义异常。",
+        "自定义异常通常通过继承`Exception`类或其子类来创建。",
+        "自定义异常只能用于主动引发（raise），不能被自动引发。"
+      ],
+      "user_answer": "自定义异常通常通过继承`Exception`类或其子类来创建。",
+      "correct_answer": "自定义异常通常通过继承`Exception`类或其子类来创建。",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码可能存在什么问题？\ntry:\n    do_something()\nexcept Exception as e:\n    # 处理异常\n    pass\nfinally:\n    cleanup()",
+      "options": [
+        "`except`块太宽泛，可能掩盖`KeyboardInterrupt`。",
+        "`finally`块中的`cleanup()`函数可能不会被执行。",
+        "`except`块太宽泛，可能掩盖`KeyboardInterrupt`。",
+        "`except Exception as e:`不能捕获所有错误。"
+      ],
+      "user_answer": "`except`块太宽泛，可能掩盖`KeyboardInterrupt`。",
+      "correct_answer": "`except`块太宽泛，可能掩盖`KeyboardInterrupt`。",
+      "is_correct": true
+    },
+    {
+      "question": "在示例2的`process_list`函数中，如果`my_list = [1, 2, 3]`，调用`process_list(my_list, ‘a’)`会触发哪个except块？",
+      "options": [
+        "IndexError",
+        "ValueError",
+        "Exception",
+        "TypeError"
+      ],
+      "user_answer": "TypeError",
+      "correct_answer": "TypeError",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项不是使用异常处理带来的好处？",
+      "options": [
+        "使程序在遇到错误时不会立即崩溃。",
+        "允许将错误处理逻辑与主业务逻辑分离。",
+        "可以自动更正程序中的逻辑错误。",
+        "提供了一种清晰的机制来处理程序中可预见的意外情况。"
+      ],
+      "user_answer": "可以自动更正程序中的逻辑错误。",
+      "correct_answer": "可以自动更正程序中的逻辑错误。",
+      "is_correct": true
+    }
+  ]
+}

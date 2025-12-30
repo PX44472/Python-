@@ -1,0 +1,383 @@
+{
+  "concept": "Python Core Syntax/File Input and Output",
+  "concept_slug": "file-input-and-output",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:50:50.614693",
+  "total_questions": 31,
+  "correct_count": 31,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "Python 中文件输入输出（File I/O）的主要作用是什么？",
+      "options": [
+        "提高程序的计算速度",
+        "管理计算机的网络连接",
+        "仅用于在屏幕上打印程序的运行结果",
+        "在程序与文件系统之间进行数据交换，实现数据的持久化存储或读取"
+      ],
+      "user_answer": "在程序与文件系统之间进行数据交换，实现数据的持久化存储或读取",
+      "correct_answer": "在程序与文件系统之间进行数据交换，实现数据的持久化存储或读取",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，使用`open()`函数打开文件后，必须执行什么操作以防止资源泄露和确保数据写入？",
+      "options": [
+        "删除文件",
+        "重命名文件",
+        "移动文件指针到开头",
+        "关闭文件"
+      ],
+      "user_answer": "关闭文件",
+      "correct_answer": "关闭文件",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个是打开文件进行只读操作的模式字符？",
+      "options": [
+        "'w'",
+        "'r'",
+        "'a'",
+        "'x'"
+      ],
+      "user_answer": "'r'",
+      "correct_answer": "'r'",
+      "is_correct": true
+    },
+    {
+      "question": "如果想要在文件末尾添加新内容而不删除原有内容，应该使用哪种模式打开文件？",
+      "options": [
+        "'a'",
+        "'w'",
+        "'r'",
+        "'r+'"
+      ],
+      "user_answer": "'a'",
+      "correct_answer": "'a'",
+      "is_correct": true
+    },
+    {
+      "question": "使用`‘w’`模式打开一个已存在的文件并写入内容，会发生什么？",
+      "options": [
+        "程序会报错",
+        "文件原有内容会被清空，然后写入新内容",
+        "文件原有内容会被保留，新内容加在开头",
+        "只能在文件不存在时使用"
+      ],
+      "user_answer": "文件原有内容会被清空，然后写入新内容",
+      "correct_answer": "文件原有内容会被清空，然后写入新内容",
+      "is_correct": true
+    },
+    {
+      "question": "处理图片、音频等非文本文件时，通常需要在模式字符串中添加哪个字母来表示二进制模式？",
+      "options": [
+        "b",
+        "t",
+        "n",
+        "x"
+      ],
+      "user_answer": "b",
+      "correct_answer": "b",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种方法是处理文件I/O的最佳实践，因为它能自动管理文件的打开和关闭？",
+      "options": [
+        "使用`try...finally`块",
+        "使用`with`语句（上下文管理器）",
+        "使用`while`循环",
+        "使用`for`循环"
+      ],
+      "user_answer": "使用`with`语句（上下文管理器）",
+      "correct_answer": "使用`with`语句（上下文管理器）",
+      "is_correct": true
+    },
+    {
+      "question": "在`with open(‘data.txt‘) as f:`代码块结束后，文件`data.txt`的状态是？",
+      "options": [
+        "仍然打开着，需要手动关闭",
+        "模式被自动改为只读",
+        "已被删除",
+        "已被自动关闭"
+      ],
+      "user_answer": "已被自动关闭",
+      "correct_answer": "已被自动关闭",
+      "is_correct": true
+    },
+    {
+      "question": "`file.read()`方法的作用是什么？",
+      "options": [
+        "读取文件的一行内容",
+        "仅读取文件的前10个字符",
+        "读取文件的所有行到一个列表中",
+        "读取文件的全部内容到一个字符串中"
+      ],
+      "user_answer": "读取文件的全部内容到一个字符串中",
+      "correct_answer": "读取文件的全部内容到一个字符串中",
+      "is_correct": true
+    },
+    {
+      "question": "`file.readline()`方法的作用是什么？",
+      "options": [
+        "读取文件的全部内容",
+        "读取文件的所有行到一个列表中",
+        "读取文件的下一行内容（包含换行符）",
+        "跳转到文件的下一行"
+      ],
+      "user_answer": "读取文件的下一行内容（包含换行符）",
+      "correct_answer": "读取文件的下一行内容（包含换行符）",
+      "is_correct": true
+    },
+    {
+      "question": "`file.readlines()`方法的返回值是什么类型？",
+      "options": [
+        "字符串（str）",
+        "列表（list），其中每个元素是一行文本",
+        "元组（tuple）",
+        "字典（dict）"
+      ],
+      "user_answer": "列表（list），其中每个元素是一行文本",
+      "correct_answer": "列表（list），其中每个元素是一行文本",
+      "is_correct": true
+    },
+    {
+      "question": "想要高效地逐行处理一个非常大的文本文件，避免内存不足，最好使用以下哪种方式？",
+      "options": [
+        "`content = file.read()`",
+        "`lines = file.readlines()`",
+        "使用`for line in file:`循环",
+        "多次调用`file.read(1024)`"
+      ],
+      "user_answer": "使用`for line in file:`循环",
+      "correct_answer": "使用`for line in file:`循环",
+      "is_correct": true
+    },
+    {
+      "question": "`file.write(‘Hello‘)`方法的作用是什么？",
+      "options": [
+        "在屏幕上打印‘Hello‘",
+        "将字符串‘Hello‘写入文件",
+        "从文件中读取‘Hello‘",
+        "检查文件中是否包含‘Hello‘"
+      ],
+      "user_answer": "将字符串‘Hello‘写入文件",
+      "correct_answer": "将字符串‘Hello‘写入文件",
+      "is_correct": true
+    },
+    {
+      "question": "`file.writelines([‘line1\n‘, ‘line2\n‘])`方法接受什么类型的参数？",
+      "options": [
+        "一个字符串",
+        "一个字典",
+        "一个可迭代对象（如列表），其中的元素是字符串",
+        "一个整数"
+      ],
+      "user_answer": "一个可迭代对象（如列表），其中的元素是字符串",
+      "correct_answer": "一个可迭代对象（如列表），其中的元素是字符串",
+      "is_correct": true
+    },
+    {
+      "question": "读取一个包含中文的文本文件时出现乱码，最可能的原因是什么？",
+      "options": [
+        "打开文件时指定的编码与实际文件编码不匹配",
+        "使用了`‘w‘`模式",
+        "文件太大",
+        "没有使用`with`语句"
+      ],
+      "user_answer": "打开文件时指定的编码与实际文件编码不匹配",
+      "correct_answer": "打开文件时指定的编码与实际文件编码不匹配",
+      "is_correct": true
+    },
+    {
+      "question": "为了解决中文字符乱码问题，在`open()`函数中应该使用哪个参数？",
+      "options": [
+        "`mode=‘utf-8‘`",
+        "`errors=‘ignore‘`",
+        "`newline=‘\n‘`",
+        "`encoding=‘utf-8‘`"
+      ],
+      "user_answer": "`encoding=‘utf-8‘`",
+      "correct_answer": "`encoding=‘utf-8‘`",
+      "is_correct": true
+    },
+    {
+      "question": "使用`‘r‘`模式打开一个不存在的文件，会引发什么？",
+      "options": [
+        "静默地创建一个新文件",
+        "程序崩溃且无提示",
+        "`FileNotFoundError`异常",
+        "打开一个空文件"
+      ],
+      "user_answer": "`FileNotFoundError`异常",
+      "correct_answer": "`FileNotFoundError`异常",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪段代码正确地使用`with`语句读取文件并打印每一行？",
+      "options": [
+        "with open(‘file.txt‘, ‘r‘) as f: print(f.read())",
+        "with open(‘file.txt‘, ‘r‘) as f: lines = f.readlines()",
+        "with open(‘file.txt‘) as f: for line in f: print(line)",
+        "open(‘file.txt‘, ‘r‘) with f: print(f.read())"
+      ],
+      "user_answer": "with open(‘file.txt‘) as f: for line in f: print(line)",
+      "correct_answer": "with open(‘file.txt‘) as f: for line in f: print(line)",
+      "is_correct": true
+    },
+    {
+      "question": "文件对象的`seek(0)`方法通常用来做什么？",
+      "options": [
+        "将文件指针移动到文件的开头",
+        "关闭文件",
+        "将文件指针移动到文件的末尾",
+        "读取文件的第一行"
+      ],
+      "user_answer": "将文件指针移动到文件的开头",
+      "correct_answer": "将文件指针移动到文件的开头",
+      "is_correct": true
+    },
+    {
+      "question": "调用`file.close()`之后，再尝试读取该文件对象会怎样？",
+      "options": [
+        "可以正常读取",
+        "返回空字符串",
+        "会自动重新打开文件",
+        "会引发`ValueError`异常"
+      ],
+      "user_answer": "会引发`ValueError`异常",
+      "correct_answer": "会引发`ValueError`异常",
+      "is_correct": true
+    },
+    {
+      "question": "`‘r+‘`模式与`‘w+‘`模式的主要区别是什么？",
+      "options": [
+        "`‘r+‘`要求文件必须存在，`‘w+‘`不存在则创建",
+        "`‘r+‘`只能读，`‘w+‘`只能写",
+        "`‘r+‘`是二进制模式，`‘w+‘`是文本模式",
+        "没有区别"
+      ],
+      "user_answer": "`‘r+‘`要求文件必须存在，`‘w+‘`不存在则创建",
+      "correct_answer": "`‘r+‘`要求文件必须存在，`‘w+‘`不存在则创建",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个选项可以安全地向文件`log.txt`中添加一行时间戳记录？",
+      "options": [
+        "with open(‘log.txt‘, ‘a‘) as f: f.write(‘2023-10-01 10:00:00\n‘)",
+        "with open(‘log.txt‘, ‘w‘) as f: f.write(‘2023-10-01 10:00:00\n‘)",
+        "with open(‘log.txt‘, ‘r‘) as f: f.write(‘2023-10-01 10:00:00\n‘)",
+        "open(‘log.txt‘).write(‘2023-10-01 10:00:00\n‘)"
+      ],
+      "user_answer": "with open(‘log.txt‘, ‘a‘) as f: f.write(‘2023-10-01 10:00:00\n‘)",
+      "correct_answer": "with open(‘log.txt‘, ‘a‘) as f: f.write(‘2023-10-01 10:00:00\n‘)",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪一项不是文件对象的方法？",
+      "options": [
+        "`read()`",
+        "`write()`",
+        "`open()`",
+        "`close()`"
+      ],
+      "user_answer": "`open()`",
+      "correct_answer": "`open()`",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码执行后，文件`test.txt`中的内容是什么？`with open(‘test.txt‘, ‘w‘) as f: f.write(‘ab‘); f.write(‘cd‘)`",
+      "options": [
+        "ab",
+        "cd",
+        "abcd",
+        "文件为空"
+      ],
+      "user_answer": "abcd",
+      "correct_answer": "abcd",
+      "is_correct": true
+    },
+    {
+      "question": "关于文件编码，以下说法正确的是？",
+      "options": [
+        "Python会自动检测所有文件的正确编码",
+        "在Windows系统下创建的纯英文文本文件也可能因编码问题在不同系统上读取错误",
+        "对于只包含英文字母的文件，不需要关心编码",
+        "不指定`encoding`参数总是安全的"
+      ],
+      "user_answer": "在Windows系统下创建的纯英文文本文件也可能因编码问题在不同系统上读取错误",
+      "correct_answer": "在Windows系统下创建的纯英文文本文件也可能因编码问题在不同系统上读取错误",
+      "is_correct": true
+    },
+    {
+      "question": "为了读取一个CSV格式的数据文件，以下哪种方法最合适？",
+      "options": [
+        "使用`‘rb‘`二进制模式打开",
+        "使用`‘r‘`文本模式打开，并指定正确的编码",
+        "使用`‘a‘`模式打开",
+        "使用`‘w‘`模式打开"
+      ],
+      "user_answer": "使用`‘r‘`文本模式打开，并指定正确的编码",
+      "correct_answer": "使用`‘r‘`文本模式打开，并指定正确的编码",
+      "is_correct": true
+    },
+    {
+      "question": "执行`print(file.closed)`可以输出什么？",
+      "options": [
+        "文件的内容",
+        "一个布尔值，表示文件是否已关闭",
+        "文件的大小",
+        "文件的编码"
+      ],
+      "user_answer": "一个布尔值，表示文件是否已关闭",
+      "correct_answer": "一个布尔值，表示文件是否已关闭",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码片段的功能是什么？`if os.path.exists(‘data.txt‘): ...`",
+      "options": [
+        "检查文件‘data.txt‘是否存在",
+        "打开文件‘data.txt‘",
+        "删除文件‘data.txt‘",
+        "重命名文件‘data.txt‘"
+      ],
+      "user_answer": "检查文件‘data.txt‘是否存在",
+      "correct_answer": "检查文件‘data.txt‘是否存在",
+      "is_correct": true
+    },
+    {
+      "question": "`with open(‘file.bin‘, ‘wb‘) as f: f.write(data)`，这段代码中的`data`变量应该是什么类型？",
+      "options": [
+        "字符串（str）",
+        "整数（int）",
+        "字节对象（bytes）或字节数组（bytearray）",
+        "列表（list）"
+      ],
+      "user_answer": "字节对象（bytes）或字节数组（bytearray）",
+      "correct_answer": "字节对象（bytes）或字节数组（bytearray）",
+      "is_correct": true
+    },
+    {
+      "question": "`file.tell()`方法返回什么？",
+      "options": [
+        "当前文件指针的位置（距文件开头的字节偏移量）",
+        "文件的总大小（字节）",
+        "文件的总行数",
+        "文件是否可读"
+      ],
+      "user_answer": "当前文件指针的位置（距文件开头的字节偏移量）",
+      "correct_answer": "当前文件指针的位置（距文件开头的字节偏移量）",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于文件I/O的说法，哪一项是错误的？",
+      "options": [
+        "使用`with`语句可以自动处理文件的关闭",
+        "`‘a‘`模式可以在文件末尾添加内容而不删除旧数据",
+        "处理大文件时，应避免使用`.read()`方法",
+        "`.readline()`方法读取一行时会自动去除行尾的换行符"
+      ],
+      "user_answer": "`.readline()`方法读取一行时会自动去除行尾的换行符",
+      "correct_answer": "`.readline()`方法读取一行时会自动去除行尾的换行符",
+      "is_correct": true
+    }
+  ]
+}

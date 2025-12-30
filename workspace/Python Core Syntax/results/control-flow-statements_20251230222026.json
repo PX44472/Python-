@@ -1,0 +1,239 @@
+{
+  "concept": "Python Core Syntax/Control Flow Statements",
+  "concept_slug": "control-flow-statements",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:20:26.252532",
+  "total_questions": 19,
+  "correct_count": 19,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "控制流语句在程序中的主要作用是什么？",
+      "options": [
+        "提高代码的运行速度",
+        "决定代码执行的顺序、方向和次数",
+        "美化代码的格式",
+        "减少代码的错误"
+      ],
+      "user_answer": "决定代码执行的顺序、方向和次数",
+      "correct_answer": "决定代码执行的顺序、方向和次数",
+      "is_correct": true
+    },
+    {
+      "question": "Python的控制流语句主要分为哪几大类？",
+      "options": [
+        "顺序、判断、循环",
+        "条件判断、循环、流程控制关键字",
+        "输入、处理、输出",
+        "定义、调用、返回"
+      ],
+      "user_answer": "条件判断、循环、流程控制关键字",
+      "correct_answer": "条件判断、循环、流程控制关键字",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个是Python中用于条件判断的核心语句？",
+      "options": [
+        "for, in, range",
+        "break, continue, pass",
+        "if, elif, else",
+        "while, do, until"
+      ],
+      "user_answer": "if, elif, else",
+      "correct_answer": "if, elif, else",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码片段的输出是什么？score = 75\nif score >= 80:\n    print('良好')\nelif score >= 60:\n    print('及格')\nelse:\n    print('不及格')",
+      "options": [
+        "及格",
+        "良好",
+        "不及格",
+        "没有输出"
+      ],
+      "user_answer": "及格",
+      "correct_answer": "及格",
+      "is_correct": true
+    },
+    {
+      "question": "关于条件语句中的`elif`，以下描述正确的是？",
+      "options": [
+        "它可以独立使用，不需要`if`语句",
+        "它是‘end if’的缩写，用于标记条件块的结束",
+        "它是‘else if’的缩写，用于在前一个`if`或`elif`条件不成立时，检查另一个条件",
+        "它和`else`的功能完全相同"
+      ],
+      "user_answer": "它是‘else if’的缩写，用于在前一个`if`或`elif`条件不成立时，检查另一个条件",
+      "correct_answer": "它是‘else if’的缩写，用于在前一个`if`或`elif`条件不成立时，检查另一个条件",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种情况最可能导致`if`语句内的代码块没有执行？",
+      "options": [
+        "使用了`print`语句",
+        "代码块的缩进不正确",
+        "条件表达式的值为`True`",
+        "语句末尾有冒号"
+      ],
+      "user_answer": "代码块的缩进不正确",
+      "correct_answer": "代码块的缩进不正确",
+      "is_correct": true
+    },
+    {
+      "question": "`for`循环通常用于以下哪种场景？",
+      "options": [
+        "当循环次数不确定时",
+        "遍历一个已知的序列（如列表、字符串）",
+        "只有当用户输入特定指令时才停止",
+        "替代所有的`while`循环"
+      ],
+      "user_answer": "遍历一个已知的序列（如列表、字符串）",
+      "correct_answer": "遍历一个已知的序列（如列表、字符串）",
+      "is_correct": true
+    },
+    {
+      "question": "运行以下代码会输出什么？fruits = ['西瓜', '葡萄']\nfor x in fruits:\n    print('我喜欢吃', x)",
+      "options": [
+        "我喜欢吃 西瓜 葡萄",
+        "我喜欢吃 西瓜\n我喜欢吃 葡萄",
+        "x\nx",
+        "fruits\nfruits"
+      ],
+      "user_answer": "我喜欢吃 西瓜\n我喜欢吃 葡萄",
+      "correct_answer": "我喜欢吃 西瓜\n我喜欢吃 葡萄",
+      "is_correct": true
+    },
+    {
+      "question": "在`for`循环中，如果希望在找到满足条件的元素后立即停止整个循环，应该使用哪个关键字？",
+      "options": [
+        "stop",
+        "continue",
+        "pass",
+        "break"
+      ],
+      "user_answer": "break",
+      "correct_answer": "break",
+      "is_correct": true
+    },
+    {
+      "question": "在`for item in my_list:`循环结束后，变量`item`会怎样？",
+      "options": [
+        "被自动删除，无法再访问",
+        "其值变为`None`",
+        "变为一个空字符串",
+        "保留最后一次循环中被赋予的值"
+      ],
+      "user_answer": "保留最后一次循环中被赋予的值",
+      "correct_answer": "保留最后一次循环中被赋予的值",
+      "is_correct": true
+    },
+    {
+      "question": "下列关于`while`循环的描述，哪一项是正确的？",
+      "options": [
+        "只要其条件表达式的值为`True`，就会一直重复执行循环体",
+        "它总是执行固定次数",
+        "它不能用于需要用户交互的程序中",
+        "它比`for`循环的效率更低"
+      ],
+      "user_answer": "只要其条件表达式的值为`True`，就会一直重复执行循环体",
+      "correct_answer": "只要其条件表达式的值为`True`，就会一直重复执行循环体",
+      "is_correct": true
+    },
+    {
+      "question": "以下`while`循环的循环体会被执行多少次？count = 0\nwhile count < 5:\n    print(count)\n    count = count + 1",
+      "options": [
+        "0次",
+        "4次",
+        "无限次",
+        "5次"
+      ],
+      "user_answer": "5次",
+      "correct_answer": "5次",
+      "is_correct": true
+    },
+    {
+      "question": "在什么情况下，使用`while`循环比`for`循环更合适？",
+      "options": [
+        "当需要遍历一个字典的所有键时",
+        "当需要处理一个文件的所有行时",
+        "当需要将一段代码精确地执行10次时",
+        "当需要重复执行代码直到满足某个特定条件，且循环次数不确定时"
+      ],
+      "user_answer": "当需要重复执行代码直到满足某个特定条件，且循环次数不确定时",
+      "correct_answer": "当需要重复执行代码直到满足某个特定条件，且循环次数不确定时",
+      "is_correct": true
+    },
+    {
+      "question": "如何避免`while`循环成为无限循环？",
+      "options": [
+        "同时使用A和B",
+        "确保循环条件最终会变为`False`",
+        "在循环体内使用`continue`",
+        "使用`break`语句"
+      ],
+      "user_answer": "同时使用A和B",
+      "correct_answer": "同时使用A和B",
+      "is_correct": true
+    },
+    {
+      "question": "`break`关键字的作用是什么？",
+      "options": [
+        "终止当前所在的整个循环",
+        "跳过当前循环的剩余部分，直接开始下一次循环",
+        "什么也不做，只是一个占位符",
+        "暂停程序的执行"
+      ],
+      "user_answer": "终止当前所在的整个循环",
+      "correct_answer": "终止当前所在的整个循环",
+      "is_correct": true
+    },
+    {
+      "question": "分析以下代码，输出结果是什么？for i in range(5):\n    if i == 3:\n        break\n    print(i)\nprint('结束')",
+      "options": [
+        "0 1 2 3 4 结束",
+        "0 1 2 3 结束",
+        "0 1 2 结束",
+        "1 2 3 4 结束"
+      ],
+      "user_answer": "0 1 2 结束",
+      "correct_answer": "0 1 2 结束",
+      "is_correct": true
+    },
+    {
+      "question": "`continue`关键字在循环中的作用是？",
+      "options": [
+        "重新开始当前循环",
+        "退出整个程序",
+        "跳过当前循环迭代的剩余语句，直接进入下一次循环",
+        "终止当前循环和所有外层循环"
+      ],
+      "user_answer": "跳过当前循环迭代的剩余语句，直接进入下一次循环",
+      "correct_answer": "跳过当前循环迭代的剩余语句，直接进入下一次循环",
+      "is_correct": true
+    },
+    {
+      "question": "`pass`关键字的主要用途是？",
+      "options": [
+        "表示一个成功的操作",
+        "跳过错误",
+        "在语法上需要一个语句但程序不需要任何操作时，作为占位符",
+        "结束一个函数"
+      ],
+      "user_answer": "在语法上需要一个语句但程序不需要任何操作时，作为占位符",
+      "correct_answer": "在语法上需要一个语句但程序不需要任何操作时，作为占位符",
+      "is_correct": true
+    },
+    {
+      "question": "在遍历一个数字列表时，如果需要跳过所有奇数，只处理偶数，应该在循环体内使用哪个关键字？",
+      "options": [
+        "continue",
+        "pass",
+        "skip",
+        "break"
+      ],
+      "user_answer": "continue",
+      "correct_answer": "continue",
+      "is_correct": true
+    }
+  ]
+}

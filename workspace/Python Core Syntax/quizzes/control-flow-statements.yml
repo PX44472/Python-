@@ -1,0 +1,162 @@
+- question: 控制流语句在程序中的主要作用是什么？
+  options:
+    A: 提高代码的运行速度
+    B: 决定代码执行的顺序、方向和次数
+    C: 美化代码的格式
+    D: 减少代码的错误
+  answer: B
+  explanation: 根据文档核心定义，控制流语句是编程中的‘决策者’，它们决定了程序代码执行的顺序、方向和次数。
+- question: Python的控制流语句主要分为哪几大类？
+  options:
+    A: 顺序、判断、循环
+    B: 条件判断、循环、流程控制关键字
+    C: 输入、处理、输出
+    D: 定义、调用、返回
+  answer: B
+  explanation: 文档在‘关键特征’部分明确指出，Python的控制流语句主要分为三大类：条件判断、循环和流程控制关键字。
+- question: 下列哪个是Python中用于条件判断的核心语句？
+  options:
+    A: for, in, range
+    B: break, continue, pass
+    C: if, elif, else
+    D: while, do, until
+  answer: C
+  explanation: 文档指出，条件判断的核心语句是if, elif, else。
+- question: "以下代码片段的输出是什么？score = 75\nif score >= 80:\n    print('良好')\nelif score\
+    \ >= 60:\n    print('及格')\nelse:\n    print('不及格')"
+  options:
+    A: 及格
+    B: 良好
+    C: 不及格
+    D: 没有输出
+  answer: A
+  explanation: score为75，不满足第一个条件(score>=80)，但满足第二个条件(score>=60)，因此执行对应的代码块，输出‘及格’。elif在之前的if不成立时进行检查。
+- question: 关于条件语句中的`elif`，以下描述正确的是？
+  options:
+    A: 它可以独立使用，不需要`if`语句
+    B: 它是‘end if’的缩写，用于标记条件块的结束
+    C: 它是‘else if’的缩写，用于在前一个`if`或`elif`条件不成立时，检查另一个条件
+    D: 它和`else`的功能完全相同
+  answer: C
+  explanation: 根据文档代码示例中的注释，`elif`用于在之前的`if`或`elif`条件不成立时，再检查新的条件。它是‘else if’的缩写。
+- question: 以下哪种情况最可能导致`if`语句内的代码块没有执行？
+  options:
+    A: 使用了`print`语句
+    B: 代码块的缩进不正确
+    C: 条件表达式的值为`True`
+    D: 语句末尾有冒号
+  answer: B
+  explanation: 文档‘常见问题’部分指出，`if`语句代码未执行的常见原因包括条件不满足和缩进错误。其中，缩进错误会使代码不属于`if`块，导致其无条件执行或不执行（视位置而定）。
+- question: '`for`循环通常用于以下哪种场景？'
+  options:
+    A: 当循环次数不确定时
+    B: 遍历一个已知的序列（如列表、字符串）
+    C: 只有当用户输入特定指令时才停止
+    D: 替代所有的`while`循环
+  answer: B
+  explanation: 文档指出，`for`循环常用于遍历一个已知的序列（如列表、字符串），执行固定次数的循环。
+- question: "运行以下代码会输出什么？fruits = ['西瓜', '葡萄']\nfor x in fruits:\n    print('我喜欢吃',\
+    \ x)"
+  options:
+    A: 我喜欢吃 西瓜 葡萄
+    B: '我喜欢吃 西瓜
+
+      我喜欢吃 葡萄'
+    C: 'x
+
+      x'
+    D: 'fruits
+
+      fruits'
+  answer: B
+  explanation: 这是一个`for`循环遍历列表的例子。循环会执行两次：第一次`x`为‘西瓜’，第二次`x`为‘葡萄’。每次循环打印一行，因此输出两行。
+- question: 在`for`循环中，如果希望在找到满足条件的元素后立即停止整个循环，应该使用哪个关键字？
+  options:
+    A: stop
+    B: continue
+    C: pass
+    D: break
+  answer: D
+  explanation: 根据文档，`break`的作用是立即终止整个循环，跳出循环体。
+- question: 在`for item in my_list:`循环结束后，变量`item`会怎样？
+  options:
+    A: 被自动删除，无法再访问
+    B: 其值变为`None`
+    C: 变为一个空字符串
+    D: 保留最后一次循环中被赋予的值
+  answer: D
+  explanation: '`for`循环中定义的变量（如`item`）在循环结束后仍然存在，并保留其最后一次被赋的值。这是Python的变量作用域规则。'
+- question: 下列关于`while`循环的描述，哪一项是正确的？
+  options:
+    A: 只要其条件表达式的值为`True`，就会一直重复执行循环体
+    B: 它总是执行固定次数
+    C: 它不能用于需要用户交互的程序中
+    D: 它比`for`循环的效率更低
+  answer: A
+  explanation: 文档定义`while`循环为：只要条件保持为真，就会一直执行循环。
+- question: "以下`while`循环的循环体会被执行多少次？count = 0\nwhile count < 5:\n    print(count)\n\
+    \    count = count + 1"
+  options:
+    A: 0次
+    B: 4次
+    C: 无限次
+    D: 5次
+  answer: D
+  explanation: 初始`count=0`。当`count`为0,1,2,3,4时，条件`count<5`为真，各执行一次循环体并打印。当`count`增加到5时，条件为假，循环停止。共执行5次。
+- question: 在什么情况下，使用`while`循环比`for`循环更合适？
+  options:
+    A: 当需要遍历一个字典的所有键时
+    B: 当需要处理一个文件的所有行时
+    C: 当需要将一段代码精确地执行10次时
+    D: 当需要重复执行代码直到满足某个特定条件，且循环次数不确定时
+  answer: D
+  explanation: 文档‘常见问题’指出，当不确定具体要循环多少次，但只要某个条件一直成立就需要继续循环时，使用`while`循环，例如用户登录验证。
+- question: 如何避免`while`循环成为无限循环？
+  options:
+    A: 同时使用A和B
+    B: 确保循环条件最终会变为`False`
+    C: 在循环体内使用`continue`
+    D: 使用`break`语句
+  answer: A
+  explanation: 无限循环发生在`while`的条件永远为真。避免方法包括：1. 在循环体内修改影响条件的变量，使其最终为假（B）。2. 在循环体内使用`break`在特定条件下强制退出（A）。
+- question: '`break`关键字的作用是什么？'
+  options:
+    A: 终止当前所在的整个循环
+    B: 跳过当前循环的剩余部分，直接开始下一次循环
+    C: 什么也不做，只是一个占位符
+    D: 暂停程序的执行
+  answer: A
+  explanation: 根据文档，`break`的作用是立即终止整个循环，跳出循环体。
+- question: "分析以下代码，输出结果是什么？for i in range(5):\n    if i == 3:\n        break\n  \
+    \  print(i)\nprint('结束')"
+  options:
+    A: 0 1 2 3 4 结束
+    B: 0 1 2 3 结束
+    C: 0 1 2 结束
+    D: 1 2 3 4 结束
+  answer: C
+  explanation: '`for`循环遍历0到4。当`i`等于3时，执行`break`，整个`for`循环被立即终止。因此只打印了0,1,2。循环终止后执行最后的`print(''结束'')`。'
+- question: '`continue`关键字在循环中的作用是？'
+  options:
+    A: 重新开始当前循环
+    B: 退出整个程序
+    C: 跳过当前循环迭代的剩余语句，直接进入下一次循环
+    D: 终止当前循环和所有外层循环
+  answer: C
+  explanation: 根据文档，`continue`的作用是跳过当前循环的剩余语句，直接进入下一次循环。
+- question: '`pass`关键字的主要用途是？'
+  options:
+    A: 表示一个成功的操作
+    B: 跳过错误
+    C: 在语法上需要一个语句但程序不需要任何操作时，作为占位符
+    D: 结束一个函数
+  answer: C
+  explanation: 文档指出，`pass`是一个占位符，什么都不做，用于保持程序结构的完整性。常用于搭建代码框架时，先写结构，后补逻辑。
+- question: 在遍历一个数字列表时，如果需要跳过所有奇数，只处理偶数，应该在循环体内使用哪个关键字？
+  options:
+    A: continue
+    B: pass
+    C: skip
+    D: break
+  answer: A
+  explanation: 根据文档示例和解释，`continue`用于当循环中某些特定情况需要被忽略，但循环仍需继续时。遇到奇数时，使用`continue`可以跳过后续处理代码，直接进入下一次循环检查下一个数。

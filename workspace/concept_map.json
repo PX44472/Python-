@@ -1,0 +1,134 @@
+{
+  "topics": {
+    "python-core-syntax": {
+      "name": "Python Core Syntax",
+      "created_at": "2025-12-30T21:40:49.239220",
+      "concepts": {
+        "basic-syntax-and-execution": {
+          "name": "Basic Syntax and Execution",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T21:47:20.268810"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "variables-and-basic-data-types": {
+          "name": "Variables and Basic Data Types",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:06:16.851151"
+          },
+          "mastery": {
+            "best_score_percent": 97.05882352941177
+          }
+        },
+        "operators-and-expressions": {
+          "name": "Operators and Expressions",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:12:32.236773"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "control-flow-statements": {
+          "name": "Control Flow Statements",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:20:26.254661"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "functions-and-scope": {
+          "name": "Functions and Scope",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:30:50.482816"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "data-structures": {
+          "name": "Data Structures",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:37:01.342208"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "error-and-exception-handling": {
+          "name": "Error and Exception Handling",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:44:50.453242"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "file-input-and-output": {
+          "name": "File Input and Output",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T22:50:50.616491"
+          },
+          "mastery": {
+            "best_score_percent": 100.0
+          }
+        },
+        "modules-and-packages": {
+          "name": "Modules and Packages",
+          "children": [],
+          "status": {
+            "explained": false,
+            "quiz_generated": false,
+            "quiz_taken": true,
+            "last_quiz_time": "2025-12-30T23:03:28.643525"
+          },
+          "mastery": {
+            "best_score_percent": 97.05882352941177
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2025-12-30T23:03:28.643538",
+    "active_topics": [
+      "python-core-syntax"
+    ]
+  }
+}

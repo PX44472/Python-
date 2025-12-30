@@ -1,0 +1,419 @@
+{
+  "concept": "Python Core Syntax/Modules and Packages",
+  "concept_slug": "modules-and-packages",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T23:03:28.640923",
+  "total_questions": 34,
+  "correct_count": 33,
+  "accuracy": 97.05882352941177,
+  "questions": [
+    {
+      "question": "在Python中，以下关于'模块'最准确的描述是什么？",
+      "options": [
+        "一个包含Python代码的文本文件，扩展名通常是.py",
+        "一个包含多个Python文件的文件夹",
+        "一个Python内置的关键字，用于定义函数",
+        "一个只能在标准库中找到的代码集合"
+      ],
+      "user_answer": "一个包含Python代码的文本文件，扩展名通常是.py",
+      "correct_answer": "一个包含Python代码的文本文件，扩展名通常是.py",
+      "is_correct": true
+    },
+    {
+      "question": "如何将一个文件夹标识为Python'包'？",
+      "options": [
+        "文件夹内必须包含一个名为`main.py`的文件",
+        "文件夹名称必须以'.pkg'结尾",
+        "文件夹内必须包含一个名为`__init__.py`的文件",
+        "文件夹必须在项目的根目录下"
+      ],
+      "user_answer": "文件夹内必须包含一个名为`__init__.py`的文件",
+      "correct_answer": "文件夹内必须包含一个名为`__init__.py`的文件",
+      "is_correct": true
+    },
+    {
+      "question": "使用模块的主要好处是什么？",
+      "options": [
+        "提高程序的运行速度",
+        "自动修复代码中的错误",
+        "代码复用和命名空间管理",
+        "减少代码文件的大小"
+      ],
+      "user_answer": "代码复用和命名空间管理",
+      "correct_answer": "代码复用和命名空间管理",
+      "is_correct": true
+    },
+    {
+      "question": "Python自带的丰富内置模块和包的集合被称为什么？",
+      "options": [
+        "社区包",
+        "标准库",
+        "第三方库",
+        "核心框架"
+      ],
+      "user_answer": "标准库",
+      "correct_answer": "标准库",
+      "is_correct": true
+    },
+    {
+      "question": "通过`pip install package_name`命令通常安装的是什么？",
+      "options": [
+        "社区贡献的第三方包",
+        "Python标准库的补充",
+        "Python解释器的更新",
+        "操作系统工具"
+      ],
+      "user_answer": "社区贡献的第三方包",
+      "correct_answer": "社区贡献的第三方包",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档的类比，一个模块最像以下哪一项？",
+      "options": [
+        "一个图书馆",
+        "一个书架",
+        "一个文件柜",
+        "一本菜谱"
+      ],
+      "user_answer": "一本菜谱",
+      "correct_answer": "一本菜谱",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种导入方式最符合'显式优于隐式'的原则？",
+      "options": [
+        "`from math import *`",
+        "在函数内部使用 `import os`",
+        "`sqrt = 3` 然后 `from math import sqrt`",
+        "`import math`"
+      ],
+      "user_answer": "`import math`",
+      "correct_answer": "`import math`",
+      "is_correct": true
+    },
+    {
+      "question": "语句 `import pandas as pd` 中，`pd` 是什么？",
+      "options": [
+        "一个新的模块名",
+        "`pandas`模块的别名",
+        "从`pandas`导入的一个函数",
+        "一个全局变量"
+      ],
+      "user_answer": "`pandas`模块的别名",
+      "correct_answer": "`pandas`模块的别名",
+      "is_correct": true
+    },
+    {
+      "question": "什么是'循环导入'问题？",
+      "options": [
+        "一个模块导入了自己",
+        "两个或多个模块相互导入对方",
+        "导入的模块路径是一个循环目录",
+        "使用`for`循环来执行导入"
+      ],
+      "user_answer": "两个或多个模块相互导入对方",
+      "correct_answer": "两个或多个模块相互导入对方",
+      "is_correct": true
+    },
+    {
+      "question": "解决循环导入问题的策略通常不包括以下哪一项？",
+      "options": [
+        "删除所有导入语句",
+        "将共同依赖的代码提取到第三个模块中",
+        "将导入语句放在函数内部（延迟导入）",
+        "重新设计代码结构，优化模块职责划分"
+      ],
+      "user_answer": "删除所有导入语句",
+      "correct_answer": "删除所有导入语句",
+      "is_correct": true
+    },
+    {
+      "question": "执行 `from math import sqrt` 后，如何调用`sqrt`函数？",
+      "options": [
+        "`sqrt(4)`",
+        "`math.sqrt(4)`",
+        "`import sqrt(4)`",
+        "`from sqrt import (4)`"
+      ],
+      "user_answer": "`sqrt(4)`",
+      "correct_answer": "`sqrt(4)`",
+      "is_correct": true
+    },
+    {
+      "question": "包的主要作用是什么？",
+      "options": [
+        "用于组织和管理大量相关的模块",
+        "将单个Python文件编译成二进制格式",
+        "替代模块，因为包的功能更强大",
+        "加密Python源代码"
+      ],
+      "user_answer": "用于组织和管理大量相关的模块",
+      "correct_answer": "用于组织和管理大量相关的模块",
+      "is_correct": true
+    },
+    {
+      "question": "如果一个文件夹是Python包，那么它内部的文件`__init__.py`可以是什么内容？",
+      "options": [
+        "必须是空的",
+        "必须包含包的用户文档",
+        "必须列出包内所有模块的名称",
+        "可以包含包的初始化代码，也可以是空的"
+      ],
+      "user_answer": "可以包含包的初始化代码，也可以是空的",
+      "correct_answer": "可以包含包的初始化代码，也可以是空的",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档的建议，当你需要用到`numpy`模块的多个函数时，推荐如何导入？",
+      "options": [
+        "`from numpy import *`",
+        "`import numpy`",
+        "`import * from numpy`",
+        "`import numpy as np`"
+      ],
+      "user_answer": "`import numpy as np`",
+      "correct_answer": "`import numpy as np`",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种情况可能会引起命名冲突？",
+      "options": [
+        "使用 `import os`",
+        "使用 `import os as operating_system`",
+        "使用 `from module1 import *` 和 `from module2 import *`，而这两个模块有同名函数",
+        "使用 `from math import sqrt, pi`"
+      ],
+      "user_answer": "使用 `from module1 import *` 和 `from module2 import *`，而这两个模块有同名函数",
+      "correct_answer": "使用 `from module1 import *` 和 `from module2 import *`，而这两个模块有同名函数",
+      "is_correct": true
+    },
+    {
+      "question": "标准库中的`datetime`模块主要用于什么？",
+      "options": [
+        "日期和时间处理",
+        "数学计算",
+        "文件操作",
+        "系统交互"
+      ],
+      "user_answer": "日期和时间处理",
+      "correct_answer": "日期和时间处理",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个是创建自定义模块的正确步骤？",
+      "options": [
+        "在Python交互式环境中定义一个函数",
+        "创建一个扩展名为.py的文件，并在其中编写函数或变量",
+        "下载一个现成的.py文件并放在任意位置",
+        "在`__init__.py`文件中编写所有代码"
+      ],
+      "user_answer": "创建一个扩展名为.py的文件，并在其中编写函数或变量",
+      "correct_answer": "创建一个扩展名为.py的文件，并在其中编写函数或变量",
+      "is_correct": true
+    },
+    {
+      "question": "在导入语句 `from my_package.data import loader` 中，`data` 是什么？",
+      "options": [
+        "一个模块",
+        "一个子包",
+        "一个函数",
+        "一个变量"
+      ],
+      "user_answer": "一个子包",
+      "correct_answer": "一个子包",
+      "is_correct": true
+    },
+    {
+      "question": "Python'之禅'中'显式优于隐式'的理念，在模块导入中是如何体现的？",
+      "options": [
+        "鼓励使用`from module import *`以简化代码",
+        "鼓励为模块使用长且描述性的名称",
+        "鼓励将所有代码写在一个文件里",
+        "鼓励使用完整的`module.function()`形式来明确函数来源"
+      ],
+      "user_answer": "鼓励使用完整的`module.function()`形式来明确函数来源",
+      "correct_answer": "鼓励使用完整的`module.function()`形式来明确函数来源",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个选项正确描述了`sys`模块的主要用途？",
+      "options": [
+        "提供数学函数",
+        "提供日期处理功能",
+        "提供与Python解释器及其环境交互的变量和函数",
+        "提供文件路径操作功能"
+      ],
+      "user_answer": "提供与Python解释器及其环境交互的变量和函数",
+      "correct_answer": "提供与Python解释器及其环境交互的变量和函数",
+      "is_correct": true
+    },
+    {
+      "question": "假设有一个包结构`pkg/subpkg/mod.py`，在`mod.py`中想使用同目录下`helper.py`中的函数，应该如何导入？",
+      "options": [
+        "`from . import helper` 或 `from .helper import func`",
+        "`import helper`",
+        "`from pkg.subpkg import helper`",
+        "`import pkg.subpkg.helper`"
+      ],
+      "user_answer": "`from . import helper` 或 `from .helper import func`",
+      "correct_answer": "`from . import helper` 或 `from .helper import func`",
+      "is_correct": true
+    },
+    {
+      "question": "当使用`import my_calculator as calc`后，如何访问该模块中的`version`变量？",
+      "options": [
+        "`my_calculator.version`",
+        "`calc.version`",
+        "`version`",
+        "`import version from calc`"
+      ],
+      "user_answer": "`calc.version`",
+      "correct_answer": "`calc.version`",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种关于`__init__.py`文件的说法是错误的？",
+      "options": [
+        "它可以为空",
+        "它必须包含`__all__`列表来定义包的公开接口",
+        "在Python 3.3+中，对于命名空间包，它不是必需的",
+        "它的存在标识了一个文件夹是Python包"
+      ],
+      "user_answer": "它必须包含`__all__`列表来定义包的公开接口",
+      "correct_answer": "它必须包含`__all__`列表来定义包的公开接口",
+      "is_correct": true
+    },
+    {
+      "question": "哪个命令通常用于从PyPI（Python包索引）安装第三方包？",
+      "options": [
+        "`python get package_name`",
+        "`install package_name`",
+        "`pip install package_name`",
+        "`import package_name`"
+      ],
+      "user_answer": "`pip install package_name`",
+      "correct_answer": "`pip install package_name`",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档的类比，一个包最像以下哪一项？",
+      "options": [
+        "一道菜的烹饪步骤",
+        "一本菜谱",
+        "整个图书馆",
+        "一个图书馆的书架"
+      ],
+      "user_answer": "一个图书馆的书架",
+      "correct_answer": "一个图书馆的书架",
+      "is_correct": true
+    },
+    {
+      "question": "执行`import math`后，打印圆周率π的正确代码是？",
+      "options": [
+        "`print(math.pi)`",
+        "`print(pi)`",
+        "`print(math.PI)`",
+        "`print(PI)`"
+      ],
+      "user_answer": "`print(math.pi)`",
+      "correct_answer": "`print(math.pi)`",
+      "is_correct": true
+    },
+    {
+      "question": "使用模块化编程（模块和包）对大型项目的主要好处是什么？",
+      "options": [
+        "保证程序没有错误",
+        "使程序运行得更快",
+        "减少需要编写的代码行数",
+        "提高代码的可维护性和组织清晰度"
+      ],
+      "user_answer": "提高代码的可维护性和组织清晰度",
+      "correct_answer": "提高代码的可维护性和组织清晰度",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个导入语句的写法是无效的？",
+      "options": [
+        "`import os, sys`",
+        "`import from math sqrt`",
+        "`from math import sqrt as square_root`",
+        "`import numpy; import numpy as np`"
+      ],
+      "user_answer": "`import from math sqrt`",
+      "correct_answer": "`import from math sqrt`",
+      "is_correct": true
+    },
+    {
+      "question": "在模块的代码中，如果包含`if __name__ == '__main__':`语句块，其目的是什么？",
+      "options": [
+        "确保模块只能被导入，不能直接运行",
+        "定义模块的元数据",
+        "包含一些当模块被直接运行时才执行的代码",
+        "声明模块的编码格式"
+      ],
+      "user_answer": "包含一些当模块被直接运行时才执行的代码",
+      "correct_answer": "包含一些当模块被直接运行时才执行的代码",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪项不是Python模块化（使用模块和包）带来的优势？",
+      "options": [
+        "避免函数和变量名冲突",
+        "代码功能无限扩展（通过第三方包）",
+        "自动将代码优化为机器码",
+        "代码可以方便地在不同项目中复用"
+      ],
+      "user_answer": "自动将代码优化为机器码",
+      "correct_answer": "自动将代码优化为机器码",
+      "is_correct": true
+    },
+    {
+      "question": "对于包含多个子包和模块的大型项目，推荐的项目组织结构基于什么？",
+      "options": [
+        "将所有.py文件放在同一个目录下",
+        "将所有的函数都写在一个主模块里",
+        "只使用模块，避免使用包",
+        "使用包和子包来创建层次化的目录结构"
+      ],
+      "user_answer": "将所有.py文件放在同一个目录下",
+      "correct_answer": "使用包和子包来创建层次化的目录结构",
+      "is_correct": false
+    },
+    {
+      "question": "`os.path`是什么？",
+      "options": [
+        "`os`模块中的一个子模块（也是一个对象）",
+        "`os`模块中的一个函数",
+        "一个独立的模块",
+        "一个操作系统命令"
+      ],
+      "user_answer": "`os`模块中的一个子模块（也是一个对象）",
+      "correct_answer": "`os`模块中的一个子模块（也是一个对象）",
+      "is_correct": true
+    },
+    {
+      "question": "当你想从一个模块中只导入一个特定的函数以避免命名空间污染时，应该使用哪种语法？",
+      "options": [
+        "`import specific_function from module`",
+        "`from module import specific_function`",
+        "`import module.specific_function`",
+        "`require module: specific_function`"
+      ],
+      "user_answer": "`from module import specific_function`",
+      "correct_answer": "`from module import specific_function`",
+      "is_correct": true
+    },
+    {
+      "question": "为什么应该避免在模块的顶层代码中执行复杂的计算或打印操作？",
+      "options": [
+        "这样会导致语法错误",
+        "这样会使得模块无法被导入",
+        "这样在导入模块时，这些操作就会立即执行，可能并非本意",
+        "这样会降低计算速度"
+      ],
+      "user_answer": "这样在导入模块时，这些操作就会立即执行，可能并非本意",
+      "correct_answer": "这样在导入模块时，这些操作就会立即执行，可能并非本意",
+      "is_correct": true
+    }
+  ]
+}

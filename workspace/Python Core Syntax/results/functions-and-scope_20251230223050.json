@@ -1,0 +1,371 @@
+{
+  "concept": "Python Core Syntax/Functions and Scope",
+  "concept_slug": "functions-and-scope",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:30:50.480651",
+  "total_questions": 30,
+  "correct_count": 30,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "在 Python 中，函数的主要作用是什么？",
+      "options": [
+        "封装可重用的代码块，执行特定任务",
+        "用于定义模块",
+        "仅用于数学计算",
+        "创建新的数据类型"
+      ],
+      "user_answer": "封装可重用的代码块，执行特定任务",
+      "correct_answer": "封装可重用的代码块，执行特定任务",
+      "is_correct": true
+    },
+    {
+      "question": "Python 中使用哪个关键字来定义函数？",
+      "options": [
+        "def",
+        "function",
+        "func",
+        "define"
+      ],
+      "user_answer": "def",
+      "correct_answer": "def",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档，Python 变量查找遵循的 L->E->G->B 规则中，‘E’ 代表什么？",
+      "options": [
+        "External（外部）",
+        "Exception（异常）",
+        "Enclosing（嵌套）",
+        "End（结束）"
+      ],
+      "user_answer": "Enclosing（嵌套）",
+      "correct_answer": "Enclosing（嵌套）",
+      "is_correct": true
+    },
+    {
+      "question": "如果一个变量在函数内部定义，它的作用域是什么？",
+      "options": [
+        "全局作用域",
+        "内置作用域",
+        "嵌套作用域",
+        "局部作用域"
+      ],
+      "user_answer": "局部作用域",
+      "correct_answer": "局部作用域",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个选项正确描述了函数参数和返回值的作用？",
+      "options": [
+        "参数是内部变量，返回值用于终止函数",
+        "参数是函数接收外部数据的入口，返回值是函数执行后返回的结果",
+        "参数和返回值都是可选的，没有实际用途",
+        "参数用于输出，返回值用于输入"
+      ],
+      "user_answer": "参数是函数接收外部数据的入口，返回值是函数执行后返回的结果",
+      "correct_answer": "参数是函数接收外部数据的入口，返回值是函数执行后返回的结果",
+      "is_correct": true
+    },
+    {
+      "question": "在文档的公司类比中，‘局部作用域’ 最类似于什么？",
+      "options": [
+        "公司公告栏",
+        "员工私人办公桌抽屉",
+        "项目组共享白板",
+        "国家法律法规"
+      ],
+      "user_answer": "员工私人办公桌抽屉",
+      "correct_answer": "员工私人办公桌抽屉",
+      "is_correct": true
+    },
+    {
+      "question": "在 Python 中，函数内部可以直接做以下哪件事？",
+      "options": [
+        "修改全局变量的值而无需声明",
+        "访问内置函数（如 print）",
+        "直接访问并修改另一个不相关函数的局部变量",
+        "访问调用它的函数内部的局部变量"
+      ],
+      "user_answer": "访问内置函数（如 print）",
+      "correct_answer": "访问内置函数（如 print）",
+      "is_correct": true
+    },
+    {
+      "question": "以下代码运行后，`print(x)` 的输出是什么？`x = 10\\ndef foo():\\n    x = 20\\nfoo()\\nprint(x)`",
+      "options": [
+        "会报错",
+        "20",
+        "10",
+        "None"
+      ],
+      "user_answer": "10",
+      "correct_answer": "10",
+      "is_correct": true
+    },
+    {
+      "question": "要在一个函数内部修改全局变量的值，必须使用什么关键字？",
+      "options": [
+        "nonlocal",
+        "var",
+        "external",
+        "global"
+      ],
+      "user_answer": "global",
+      "correct_answer": "global",
+      "is_correct": true
+    },
+    {
+      "question": "在嵌套函数中，内层函数想要修改外层函数（非全局）的变量，需要使用什么关键字？",
+      "options": [
+        "nonlocal",
+        "outer",
+        "global",
+        "enclosing"
+      ],
+      "user_answer": "nonlocal",
+      "correct_answer": "nonlocal",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档，函数的主要特征不包括以下哪一项？",
+      "options": [
+        "封装性",
+        "自动并行执行",
+        "可重用性",
+        "可以接收参数和返回值"
+      ],
+      "user_answer": "自动并行执行",
+      "correct_answer": "自动并行执行",
+      "is_correct": true
+    },
+    {
+      "question": "当 Python 解释器遇到一个变量名时，默认的查找顺序是什么？",
+      "options": [
+        "G->E->L->B",
+        "B->G->E->L",
+        "L->E->G->B",
+        "E->L->G->B"
+      ],
+      "user_answer": "L->E->G->B",
+      "correct_answer": "L->E->G->B",
+      "is_correct": true
+    },
+    {
+      "question": "关于文档示例代码中的 `inner_function`，以下说法正确的是？",
+      "options": [
+        "它能直接修改 `outer_local_var` 的值",
+        "它不能访问 `outer_local_var`",
+        "它可以访问 `outer_local_var` 和 `GLOBAL_VAR`",
+        "它可以访问 `outer_local_var` 但不能访问 `GLOBAL_VAR`"
+      ],
+      "user_answer": "它可以访问 `outer_local_var` 和 `GLOBAL_VAR`",
+      "correct_answer": "它可以访问 `outer_local_var` 和 `GLOBAL_VAR`",
+      "is_correct": true
+    },
+    {
+      "question": "在函数定义中，`return` 语句的作用是什么？",
+      "options": [
+        "结束函数并可选地将一个值返回给调用者",
+        "打印结果到屏幕",
+        "从循环中跳出",
+        "声明一个全局变量"
+      ],
+      "user_answer": "结束函数并可选地将一个值返回给调用者",
+      "correct_answer": "结束函数并可选地将一个值返回给调用者",
+      "is_correct": true
+    },
+    {
+      "question": "根据‘闭包’的定义，以下哪个描述最准确？",
+      "options": [
+        "一个没有参数的函数",
+        "一个导入其他模块的函数",
+        "一个嵌套函数，它记住了其外层函数作用域中的变量",
+        "一个用 `global` 关键字的函数"
+      ],
+      "user_answer": "一个嵌套函数，它记住了其外层函数作用域中的变量",
+      "correct_answer": "一个嵌套函数，它记住了其外层函数作用域中的变量",
+      "is_correct": true
+    },
+    {
+      "question": "观察代码：`def func(): pass\\nresult = func()\\nprint(result)` 输出是什么？",
+      "options": [
+        "None",
+        "pass",
+        "会报错",
+        "0"
+      ],
+      "user_answer": "None",
+      "correct_answer": "None",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个作用域的变量，其‘生命周期’与整个 Python 脚本的运行周期相同？",
+      "options": [
+        "局部作用域",
+        "嵌套作用域",
+        "函数参数作用域",
+        "全局作用域"
+      ],
+      "user_answer": "全局作用域",
+      "correct_answer": "全局作用域",
+      "is_correct": true
+    },
+    {
+      "question": "在函数内部，语句 `x += 1` 对全局变量 `x` 有何影响？",
+      "options": [
+        "总是能成功修改全局变量 `x`",
+        "总是创建一个新的局部变量 `x`",
+        "如果函数内使用了 `global x`，则修改全局变量；否则创建一个新的局部变量 `x`",
+        "会报错，因为 `x` 未定义"
+      ],
+      "user_answer": "如果函数内使用了 `global x`，则修改全局变量；否则创建一个新的局部变量 `x`",
+      "correct_answer": "如果函数内使用了 `global x`，则修改全局变量；否则创建一个新的局部变量 `x`",
+      "is_correct": true
+    },
+    {
+      "question": "文档中的 `calculate_area` 函数，其内部变量 `area` 属于什么作用域？",
+      "options": [
+        "全局作用域",
+        "局部作用域",
+        "嵌套作用域",
+        "内置作用域"
+      ],
+      "user_answer": "局部作用域",
+      "correct_answer": "局部作用域",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于 `nonlocal` 关键字的说法，哪一项是错误的？",
+      "options": [
+        "它可以在任何函数中使用",
+        "它不能用于修改全局变量",
+        "它用于修改嵌套作用域（外层函数）中的变量",
+        "它有助于创建闭包"
+      ],
+      "user_answer": "它可以在任何函数中使用",
+      "correct_answer": "它可以在任何函数中使用",
+      "is_correct": true
+    },
+    {
+      "question": "根据代码示例，`outer_function` 内部的 `print(inner_local_var)` 语句会如何？",
+      "options": [
+        "正常打印内层函数的局部变量",
+        "因为 `inner_local_var` 是全局变量，所以可以打印",
+        "打印 `None`",
+        "引发 NameError，因为外层无法访问内层的局部变量"
+      ],
+      "user_answer": "引发 NameError，因为外层无法访问内层的局部变量",
+      "correct_answer": "引发 NameError，因为外层无法访问内层的局部变量",
+      "is_correct": true
+    },
+    {
+      "question": "函数定义 `def greet(name=‘World’):` 中的 `‘World’` 是什么？",
+      "options": [
+        "位置参数",
+        "关键字参数",
+        "返回值",
+        "默认参数值"
+      ],
+      "user_answer": "默认参数值",
+      "correct_answer": "默认参数值",
+      "is_correct": true
+    },
+    {
+      "question": "Python 内置作用域包含了什么？",
+      "options": [
+        "当前文件定义的所有函数",
+        "全局变量",
+        "所有导入模块中的函数",
+        "像 `print` 和 `len` 这样的内置函数和异常"
+      ],
+      "user_answer": "像 `print` 和 `len` 这样的内置函数和异常",
+      "correct_answer": "像 `print` 和 `len` 这样的内置函数和异常",
+      "is_correct": true
+    },
+    {
+      "question": "在一个没有嵌套的函数内部，可以访问哪种‘非局部’变量？（假设没有使用 `global` 声明）",
+      "options": [
+        "另一个不相关函数的局部变量",
+        "全局变量和内置变量",
+        "它自己的局部变量",
+        "外层函数的变量"
+      ],
+      "user_answer": "全局变量和内置变量",
+      "correct_answer": "全局变量和内置变量",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档，使用 `global` 关键字的主要目的是什么？",
+      "options": [
+        "声明函数内要读取或修改的是全局作用域的变量",
+        "在函数内部创建一个新的全局变量",
+        "导入一个模块",
+        "将局部变量变为嵌套变量"
+      ],
+      "user_answer": "声明函数内要读取或修改的是全局作用域的变量",
+      "correct_answer": "声明函数内要读取或修改的是全局作用域的变量",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `times_two = make_multiplier(2)` 执行后，`times_two` 是什么？",
+      "options": [
+        "一个整数，值为 2",
+        "一个全局变量",
+        "一个闭包函数，记住了 `factor=2`",
+        "一个字符串"
+      ],
+      "user_answer": "一个闭包函数，记住了 `factor=2`",
+      "correct_answer": "一个闭包函数，记住了 `factor=2`",
+      "is_correct": true
+    },
+    {
+      "question": "关于函数调用 `result = calculate_area(5, 3)`，以下描述错误的是？",
+      "options": [
+        "`5` 和 `3` 是传递给函数的实参",
+        "`length` 和 `width` 是函数的形参",
+        "`result` 变量存储了函数的返回值",
+        "`area` 变量在函数调用结束后依然可以在全局访问"
+      ],
+      "user_answer": "`area` 变量在函数调用结束后依然可以在全局访问",
+      "correct_answer": "`area` 变量在函数调用结束后依然可以在全局访问",
+      "is_correct": true
+    },
+    {
+      "question": "Python 中，为什么说函数提高了代码的‘可重用性’？",
+      "options": [
+        "因为函数定义后，可以通过多次调用来执行相同操作，无需重复编写相同代码",
+        "因为函数运行速度更快",
+        "因为函数必须很短",
+        "因为函数可以自动优化算法"
+      ],
+      "user_answer": "因为函数定义后，可以通过多次调用来执行相同操作，无需重复编写相同代码",
+      "correct_answer": "因为函数定义后，可以通过多次调用来执行相同操作，无需重复编写相同代码",
+      "is_correct": true
+    },
+    {
+      "question": "在 LEGB 查找规则中，如果局部作用域（L）中找到了变量名，会怎样？",
+      "options": [
+        "继续去嵌套作用域（E）查找",
+        "直接使用该局部变量，停止查找",
+        "忽略它，去全局作用域（G）查找",
+        "报错"
+      ],
+      "user_answer": "直接使用该局部变量，停止查找",
+      "correct_answer": "直接使用该局部变量，停止查找",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的‘常见问题’，解决‘函数内修改全局变量无效’问题的关键是什么？",
+      "options": [
+        "将全局变量作为参数传入函数",
+        "在函数内部使用 `global` 关键字声明要修改的变量",
+        "在函数外部重新赋值",
+        "使用 `return` 语句返回修改后的值"
+      ],
+      "user_answer": "在函数内部使用 `global` 关键字声明要修改的变量",
+      "correct_answer": "在函数内部使用 `global` 关键字声明要修改的变量",
+      "is_correct": true
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "concept": "Python Core Syntax/Variables and Basic Data Types",
+  "concept_slug": "variables-and-basic-data-types",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T22:06:16.849816",
+  "total_questions": 34,
+  "correct_count": 33,
+  "accuracy": 97.05882352941177,
+  "questions": [
+    {
+      "question": "在Python中，关于变量特征的描述，以下哪项是错误的？",
+      "options": [
+        "变量的命名可以以数字开头",
+        "变量的值在程序运行过程中可以被改变",
+        "变量的类型由赋予它的值自动决定",
+        "变量名不能是Python的保留关键字"
+      ],
+      "user_answer": "变量的命名可以以数字开头",
+      "correct_answer": "变量的命名可以以数字开头",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个选项是Python的基本数据类型？",
+      "options": [
+        "list（列表）",
+        "tuple（元组）",
+        "dict（字典）",
+        "int（整数）"
+      ],
+      "user_answer": "int（整数）",
+      "correct_answer": "int（整数）",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个变量名是合法的？",
+      "options": [
+        "123abc",
+        "_my_var",
+        "my-var",
+        "if"
+      ],
+      "user_answer": "_my_var",
+      "correct_answer": "_my_var",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `x = 5 / 2` 执行后，变量x的数据类型是什么？",
+      "options": [
+        "int",
+        "float",
+        "str",
+        "bool"
+      ],
+      "user_answer": "bool",
+      "correct_answer": "float",
+      "is_correct": false
+    },
+    {
+      "question": "表达式 `3 * 'Hi'` 的结果是什么？",
+      "options": [
+        "报错",
+        "'HiHi'",
+        "'HiHiHiHi'",
+        "'HiHiHi'"
+      ],
+      "user_answer": "'HiHiHi'",
+      "correct_answer": "'HiHiHi'",
+      "is_correct": true
+    },
+    {
+      "question": "Python中，`type(3.14)` 返回的结果是什么？",
+      "options": [
+        "<class 'float'>",
+        "<class 'int'>",
+        "<class 'str'>",
+        "<class 'bool'>"
+      ],
+      "user_answer": "<class 'float'>",
+      "correct_answer": "<class 'float'>",
+      "is_correct": true
+    },
+    {
+      "question": "将字符串转换为整数的函数是哪个？",
+      "options": [
+        "int()",
+        "str()",
+        "float()",
+        "bool()"
+      ],
+      "user_answer": "int()",
+      "correct_answer": "int()",
+      "is_correct": true
+    },
+    {
+      "question": "Python中，布尔值只有两个，它们是？",
+      "options": [
+        "True 和 False",
+        "true 和 false",
+        "0 和 1",
+        "是 和 否"
+      ],
+      "user_answer": "True 和 False",
+      "correct_answer": "True 和 False",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `age = 10; age = 'ten'` 执行后，变量age的类型是什么？",
+      "options": [
+        "str",
+        "float",
+        "int",
+        "同时具有int和str类型"
+      ],
+      "user_answer": "str",
+      "correct_answer": "str",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪种命名风格是Python官方编码规范（PEP 8）推荐的变量命名方式？",
+      "options": [
+        "myVariable（驼峰命名法）",
+        "MyVariable（帕斯卡命名法）",
+        "my_variable（蛇形命名法）",
+        "MY_VARIABLE（全大写加下划线）"
+      ],
+      "user_answer": "my_variable（蛇形命名法）",
+      "correct_answer": "my_variable（蛇形命名法）",
+      "is_correct": true
+    },
+    {
+      "question": "在Python中，哪个符号用于表示注释？",
+      "options": [
+        "//",
+        "#",
+        "/* */",
+        "--"
+      ],
+      "user_answer": "#",
+      "correct_answer": "#",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `10 // 3` 的结果是什么？",
+      "options": [
+        "3.333...",
+        "1",
+        "3",
+        "0.333..."
+      ],
+      "user_answer": "3",
+      "correct_answer": "3",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个是浮点数的例子？",
+      "options": [
+        "42",
+        "'3.14'",
+        "True",
+        "3.14"
+      ],
+      "user_answer": "3.14",
+      "correct_answer": "3.14",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `'Hello' + 'World'` 的结果是什么？",
+      "options": [
+        "'Hello World'",
+        "'HelloWorld'",
+        "报错",
+        "'Hello' 'World'"
+      ],
+      "user_answer": "'HelloWorld'",
+      "correct_answer": "'HelloWorld'",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `num = '10'; result = num + 5` 会导致什么结果？",
+      "options": [
+        "result 的值为 15",
+        "result 的值为 '105'",
+        "程序报错",
+        "result 的值为 '15'"
+      ],
+      "user_answer": "程序报错",
+      "correct_answer": "程序报错",
+      "is_correct": true
+    },
+    {
+      "question": "三引号（''' 或 ''''') 主要用于定义什么？",
+      "options": [
+        "单行字符串",
+        "多行字符串",
+        "包含单引号的字符串",
+        "包含双引号的字符串"
+      ],
+      "user_answer": "多行字符串",
+      "correct_answer": "多行字符串",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个是Python的保留关键字？",
+      "options": [
+        "if",
+        "variable",
+        "var",
+        "data"
+      ],
+      "user_answer": "if",
+      "correct_answer": "if",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `2.5e3` 的值是多少？",
+      "options": [
+        "2.5003",
+        "0.0025",
+        "2.5 * 10^3",
+        "2500"
+      ],
+      "user_answer": "2500",
+      "correct_answer": "2500",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个函数可以用于获取变量的数据类型？",
+      "options": [
+        "gettype()",
+        "typeof()",
+        "type()",
+        "dtype()"
+      ],
+      "user_answer": "type()",
+      "correct_answer": "type()",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `is_valid = 10 > 5` 执行后，变量is_valid的数据类型是什么？",
+      "options": [
+        "int",
+        "float",
+        "bool",
+        "str"
+      ],
+      "user_answer": "bool",
+      "correct_answer": "bool",
+      "is_correct": true
+    },
+    {
+      "question": "下列哪个选项不能作为变量名？",
+      "options": [
+        "1st_var",
+        "my_var_1",
+        "my_var",
+        "var1"
+      ],
+      "user_answer": "1st_var",
+      "correct_answer": "1st_var",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `int(3.9)` 的结果是什么？",
+      "options": [
+        "3.0",
+        "4",
+        "3",
+        "报错"
+      ],
+      "user_answer": "3",
+      "correct_answer": "3",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `s = 'It's a nice day.'` 会导致什么问题？",
+      "options": [
+        "语法错误",
+        "变量s的值为 'It's a nice day.'",
+        "变量s的值为 'It'",
+        "没有错误"
+      ],
+      "user_answer": "语法错误",
+      "correct_answer": "语法错误",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于变量动态类型的描述，正确的是？",
+      "options": [
+        "变量必须在使用前声明类型",
+        "变量一旦赋值，其类型就不能改变",
+        "同一个变量可以被赋予不同类型的值",
+        "变量没有类型"
+      ],
+      "user_answer": "同一个变量可以被赋予不同类型的值",
+      "correct_answer": "同一个变量可以被赋予不同类型的值",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `bool(0)` 的结果是什么？",
+      "options": [
+        "True",
+        "False",
+        "0",
+        "报错"
+      ],
+      "user_answer": "False",
+      "correct_answer": "False",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个是有效的字符串表示？",
+      "options": [
+        "'Hello'",
+        "'Hello'",
+        "‘Hello’（中文引号）",
+        "以上都是"
+      ],
+      "user_answer": "'Hello'",
+      "correct_answer": "'Hello'",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `10 % 3` 的结果是什么？",
+      "options": [
+        "3.333...",
+        "3",
+        "0",
+        "1"
+      ],
+      "user_answer": "1",
+      "correct_answer": "1",
+      "is_correct": true
+    },
+    {
+      "question": "将整数转换为字符串的函数是哪个？",
+      "options": [
+        "int()",
+        "float()",
+        "str()",
+        "chr()"
+      ],
+      "user_answer": "str()",
+      "correct_answer": "str()",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个赋值语句会导致变量被赋值为布尔类型？",
+      "options": [
+        "x = True",
+        "x = 'True'",
+        "x = 1",
+        "x = 1.0"
+      ],
+      "user_answer": "x = True",
+      "correct_answer": "x = True",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `price = 9.99; print(type(price))` 会输出什么？",
+      "options": [
+        "<class 'int'>",
+        "<class 'decimal'>",
+        "<class 'str'>",
+        "<class 'float'>"
+      ],
+      "user_answer": "<class 'float'>",
+      "correct_answer": "<class 'float'>",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于字符串的说法，错误的是？",
+      "options": [
+        "字符串可以用单引号或双引号定义",
+        "字符串可以与整数相乘",
+        "字符串可以使用三引号定义多行文本",
+        "字符串可以与整数相加"
+      ],
+      "user_answer": "字符串可以与整数相加",
+      "correct_answer": "字符串可以与整数相加",
+      "is_correct": true
+    },
+    {
+      "question": "表达式 `float(7)` 的结果是什么？",
+      "options": [
+        "7",
+        "报错",
+        "'7.0'",
+        "7.0"
+      ],
+      "user_answer": "7.0",
+      "correct_answer": "7.0",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个变量名符合Python命名规范且有意义？",
+      "options": [
+        "a",
+        "student_name",
+        "StudentName",
+        "1name"
+      ],
+      "user_answer": "student_name",
+      "correct_answer": "student_name",
+      "is_correct": true
+    },
+    {
+      "question": "代码 `x = 5; y = x; x = 10` 执行后，y的值是多少？",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "报错"
+      ],
+      "user_answer": "5",
+      "correct_answer": "5",
+      "is_correct": true
+    }
+  ]
+}

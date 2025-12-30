@@ -1,0 +1,275 @@
+{
+  "concept": "Python Core Syntax/Basic Syntax and Execution",
+  "concept_slug": "basic-syntax-and-execution",
+  "topic": "Python Core Syntax",
+  "quiz_time": "2025-12-30T21:47:20.266268",
+  "total_questions": 22,
+  "correct_count": 22,
+  "accuracy": 100.0,
+  "questions": [
+    {
+      "question": "Python 核心语法最主要的作用是什么？",
+      "options": [
+        "提供一套基础规则和结构，让计算机能够正确理解和执行指令",
+        "提高代码的运行速度",
+        "让代码可以在任何操作系统上运行",
+        "简化程序的调试过程"
+      ],
+      "user_answer": "提供一套基础规则和结构，让计算机能够正确理解和执行指令",
+      "correct_answer": "提供一套基础规则和结构，让计算机能够正确理解和执行指令",
+      "is_correct": true
+    },
+    {
+      "question": "Python 中，使用什么方式来定义代码块（如循环体、条件分支）？",
+      "options": [
+        "花括号 {}",
+        "关键字 `begin` 和 `end`",
+        "缩进（空格或制表符）",
+        "圆括号 ()"
+      ],
+      "user_answer": "缩进（空格或制表符）",
+      "correct_answer": "缩进（空格或制表符）",
+      "is_correct": true
+    },
+    {
+      "question": "以下关于 Python 变量类型声明的描述，哪项是正确的？",
+      "options": [
+        "声明变量时必须指定其数据类型（如 int， str）",
+        "变量类型一旦确定就不能改变",
+        "Python 是动态类型语言，声明变量时无需指定类型，解释器在运行时自动推断",
+        "必须使用 `var` 关键字来声明变量"
+      ],
+      "user_answer": "Python 是动态类型语言，声明变量时无需指定类型，解释器在运行时自动推断",
+      "correct_answer": "Python 是动态类型语言，声明变量时无需指定类型，解释器在运行时自动推断",
+      "is_correct": true
+    },
+    {
+      "question": "当我们执行 `python my_script.py` 命令时，起到核心作用的程序是什么？",
+      "options": [
+        "Python 编译器",
+        "操作系统内核",
+        "文本编辑器",
+        "Python 解释器"
+      ],
+      "user_answer": "Python 解释器",
+      "correct_answer": "Python 解释器",
+      "is_correct": true
+    },
+    {
+      "question": "在 Python 代码中，`print` 函数的主要作用是什么？",
+      "options": [
+        "从键盘读取用户输入",
+        "向控制台（屏幕）输出信息",
+        "将数据保存到文件中",
+        "定义一个变量"
+      ],
+      "user_answer": "向控制台（屏幕）输出信息",
+      "correct_answer": "向控制台（屏幕）输出信息",
+      "is_correct": true
+    },
+    {
+      "question": "在 Python 中，下列哪个符号用于创建列表（list）数据类型？",
+      "options": [
+        "圆括号 ()",
+        "方括号 []",
+        "花括号 {}",
+        "尖括号 <>"
+      ],
+      "user_answer": "方括号 []",
+      "correct_answer": "方括号 []",
+      "is_correct": true
+    },
+    {
+      "question": "Python 中，`if` 语句或 `for` 循环语句的末尾通常需要添加什么符号？",
+      "options": [
+        "分号（;）",
+        "句号（.）",
+        "冒号（:）",
+        "不需要任何特殊符号"
+      ],
+      "user_answer": "冒号（:）",
+      "correct_answer": "冒号（:）",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪一项不是 Python 核心语法的关键特征？",
+      "options": [
+        "代码简洁易读",
+        "使用缩进定义代码块",
+        "动态类型",
+        "需要先编译成可执行文件才能运行"
+      ],
+      "user_answer": "需要先编译成可执行文件才能运行",
+      "correct_answer": "需要先编译成可执行文件才能运行",
+      "is_correct": true
+    },
+    {
+      "question": "如果一个变量被赋值为 `is_active = True`，那么这个变量的数据类型是什么？",
+      "options": [
+        "字符串（str）",
+        "整数（int）",
+        "布尔值（bool）",
+        "浮点数（float）"
+      ],
+      "user_answer": "布尔值（bool）",
+      "correct_answer": "布尔值（bool）",
+      "is_correct": true
+    },
+    {
+      "question": "在函数定义中，使用哪个关键字来标明函数体的开始？",
+      "options": [
+        "def",
+        "function",
+        "func",
+        "define"
+      ],
+      "user_answer": "def",
+      "correct_answer": "def",
+      "is_correct": true
+    },
+    {
+      "question": "Python 中，用于表示单行注释的符号是什么？",
+      "options": [
+        "#",
+        "/* ... */",
+        "--",
+        "//"
+      ],
+      "user_answer": "#",
+      "correct_answer": "#",
+      "is_correct": true
+    },
+    {
+      "question": "想要将多条语句写在同一行，应该用什么符号分隔它们？",
+      "options": [
+        "分号（;）",
+        "点号（.）",
+        "逗号（,）",
+        "冒号（:）"
+      ],
+      "user_answer": "分号（;）",
+      "correct_answer": "分号（;）",
+      "is_correct": true
+    },
+    {
+      "question": "在类比中，Python 解释器被比作什么角色？",
+      "options": [
+        "菜谱作者",
+        "忠实的厨师",
+        "菜谱格式",
+        "厨房用具"
+      ],
+      "user_answer": "忠实的厨师",
+      "correct_answer": "忠实的厨师",
+      "is_correct": true
+    },
+    {
+      "question": "Python 源代码文件通常使用什么扩展名？",
+      "options": [
+        ".txt",
+        ".py",
+        ".exe",
+        ".code"
+      ],
+      "user_answer": ".py",
+      "correct_answer": ".py",
+      "is_correct": true
+    },
+    {
+      "question": "以下哪个选项正确地展示了一个 Python 字典（dictionary）的创建？",
+      "options": [
+        "dict = ()",
+        "dict = []",
+        "dict = <>",
+        "dict = {}"
+      ],
+      "user_answer": "dict = {}",
+      "correct_answer": "dict = {}",
+      "is_correct": true
+    },
+    {
+      "question": "关于 Python 语句的结束，最常规和推荐的做法是什么？",
+      "options": [
+        "每条语句必须以分号（;）结束",
+        "必须使用 `end` 关键字结束",
+        "必须用空行分隔每条语句",
+        "换行符就表示一条语句的结束"
+      ],
+      "user_answer": "换行符就表示一条语句的结束",
+      "correct_answer": "换行符就表示一条语句的结束",
+      "is_correct": true
+    },
+    {
+      "question": "在 `for course in courses:` 这行代码中，冒号（:）的作用是什么？",
+      "options": [
+        "表示一个语句的结束",
+        "表示接下来是循环体代码块，循环体需要缩进",
+        "用于分隔循环条件和循环体",
+        "它是一个可选的装饰符号"
+      ],
+      "user_answer": "表示接下来是循环体代码块，循环体需要缩进",
+      "correct_answer": "表示接下来是循环体代码块，循环体需要缩进",
+      "is_correct": true
+    },
+    {
+      "question": "Python 解释器执行 `.py` 文件的基本过程是什么？",
+      "options": [
+        "一次性将整个文件编译成机器码，然后执行",
+        "将代码转换成另一种高级语言再执行",
+        "逐行读取源代码，检查语法并立即解释执行",
+        "仅在运行时遇到错误时才检查语法"
+      ],
+      "user_answer": "逐行读取源代码，检查语法并立即解释执行",
+      "correct_answer": "逐行读取源代码，检查语法并立即解释执行",
+      "is_correct": true
+    },
+    {
+      "question": "设计者认为使用缩进而非花括号的主要优点是什么？",
+      "options": [
+        "能让代码运行更快",
+        "强制代码具有一致、清晰的可视化结构，增强可读性",
+        "能自动修复逻辑错误",
+        "允许更灵活的代码格式"
+      ],
+      "user_answer": "强制代码具有一致、清晰的可视化结构，增强可读性",
+      "correct_answer": "强制代码具有一致、清晰的可视化结构，增强可读性",
+      "is_correct": true
+    },
+    {
+      "question": "在代码 `print(\"-\" * 30)` 中，`\"-\" * 30` 的作用是什么？",
+      "options": [
+        "将字符串“-”重复30次并连接成一个新字符串",
+        "计算数字30的负数",
+        "这是一个无效的语法，会报错",
+        "将数字30转换为字符串"
+      ],
+      "user_answer": "将字符串“-”重复30次并连接成一个新字符串",
+      "correct_answer": "将字符串“-”重复30次并连接成一个新字符串",
+      "is_correct": true
+    },
+    {
+      "question": "下面哪段代码正确地展示了 Python 的条件判断结构？",
+      "options": [
+        "if x > 5: print('Large')",
+        "if x > 5 then print('Large')",
+        "if (x > 5) { print('Large') }",
+        "if x > 5 -> print('Large')"
+      ],
+      "user_answer": "if x > 5: print('Large')",
+      "correct_answer": "if x > 5: print('Large')",
+      "is_correct": true
+    },
+    {
+      "question": "根据文档中的‘简单类比’，代码中的‘缩进’相当于菜谱中的什么？",
+      "options": [
+        "菜谱的标题",
+        "食材列表",
+        "烹饪的总时间",
+        "主步骤下的子步骤层级"
+      ],
+      "user_answer": "主步骤下的子步骤层级",
+      "correct_answer": "主步骤下的子步骤层级",
+      "is_correct": true
+    }
+  ]
+}

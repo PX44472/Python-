@@ -1,0 +1,272 @@
+- question: 在Python中，关于变量特征的描述，以下哪项是错误的？
+  options:
+    A: 变量的命名可以以数字开头
+    B: 变量的值在程序运行过程中可以被改变
+    C: 变量的类型由赋予它的值自动决定
+    D: 变量名不能是Python的保留关键字
+  answer: A
+  explanation: 变量命名规则规定：变量名不能以数字开头，只能包含字母、数字和下划线，且不能是保留关键字。
+- question: 以下哪个选项是Python的基本数据类型？
+  options:
+    A: list（列表）
+    B: tuple（元组）
+    C: dict（字典）
+    D: int（整数）
+  answer: D
+  explanation: Python中最基础的四种基本数据类型是整数（int）、浮点数（float）、字符串（str）和布尔值（bool）。列表、字典、元组属于更复杂的数据结构。
+- question: 下列哪个变量名是合法的？
+  options:
+    A: 123abc
+    B: _my_var
+    C: my-var
+    D: if
+  answer: B
+  explanation: 变量名可以包含字母、数字和下划线，但不能以数字开头，不能包含连字符（-），且不能是保留关键字（如if）。
+- question: 代码 `x = 5 / 2` 执行后，变量x的数据类型是什么？
+  options:
+    A: int
+    B: float
+    C: str
+    D: bool
+  answer: B
+  explanation: 在Python中，除法运算符`/`执行的是浮点数除法，结果总是浮点数，即使能整除也是如此。
+- question: 表达式 `3 * 'Hi'` 的结果是什么？
+  options:
+    A: 报错
+    B: '''HiHi'''
+    C: '''HiHiHiHi'''
+    D: '''HiHiHi'''
+  answer: D
+  explanation: 字符串可以与整数相乘，表示重复字符串相应次数。3 * 'Hi' 的结果是 'HiHiHi'。
+- question: Python中，`type(3.14)` 返回的结果是什么？
+  options:
+    A: <class 'float'>
+    B: <class 'int'>
+    C: <class 'str'>
+    D: <class 'bool'>
+  answer: A
+  explanation: '`type()`函数用于查看对象的类型。3.14是浮点数，所以返回`<class ''float''>`。'
+- question: 将字符串转换为整数的函数是哪个？
+  options:
+    A: int()
+    B: str()
+    C: float()
+    D: bool()
+  answer: A
+  explanation: '`int()`函数可以将符合整数格式的字符串（如''123''）转换成整数类型。'
+- question: Python中，布尔值只有两个，它们是？
+  options:
+    A: True 和 False
+    B: true 和 false
+    C: 0 和 1
+    D: 是 和 否
+  answer: A
+  explanation: Python中的布尔类型是`bool`，只有两个值：`True`（真）和`False`（假），注意首字母大写。
+- question: 代码 `age = 10; age = 'ten'` 执行后，变量age的类型是什么？
+  options:
+    A: str
+    B: float
+    C: int
+    D: 同时具有int和str类型
+  answer: A
+  explanation: Python是动态类型语言，变量的类型由最近一次赋值决定。最后赋值为字符串'ten'，所以age的类型是字符串。
+- question: 以下哪种命名风格是Python官方编码规范（PEP 8）推荐的变量命名方式？
+  options:
+    A: myVariable（驼峰命名法）
+    B: MyVariable（帕斯卡命名法）
+    C: my_variable（蛇形命名法）
+    D: MY_VARIABLE（全大写加下划线）
+  answer: C
+  explanation: PEP 8推荐使用蛇形命名法（小写字母加下划线）来命名变量和函数。
+- question: 在Python中，哪个符号用于表示注释？
+  options:
+    A: //
+    B: '#'
+    C: /* */
+    D: --
+  answer: B
+  explanation: Python使用井号（#）表示单行注释。多行注释通常使用三引号字符串（但本质上是字符串，不是真正的注释语法）。
+- question: 表达式 `10 // 3` 的结果是什么？
+  options:
+    A: 3.333...
+    B: '1'
+    C: '3'
+    D: 0.333...
+  answer: C
+  explanation: '`//`是取整除法（floor division）运算符，它返回商的整数部分，丢弃小数部分。'
+- question: 以下哪个是浮点数的例子？
+  options:
+    A: '42'
+    B: '''3.14'''
+    C: 'True'
+    D: '3.14'
+  answer: D
+  explanation: 浮点数是带有小数点的数字。42是整数，'3.14'是字符串，True是布尔值。
+- question: 表达式 `'Hello' + 'World'` 的结果是什么？
+  options:
+    A: '''Hello World'''
+    B: '''HelloWorld'''
+    C: 报错
+    D: '''Hello'' ''World'''
+  answer: B
+  explanation: 加号（+）可以用于连接两个字符串，结果是一个新的字符串。注意中间没有自动添加空格。
+- question: 代码 `num = '10'; result = num + 5` 会导致什么结果？
+  options:
+    A: result 的值为 15
+    B: result 的值为 '105'
+    C: 程序报错
+    D: result 的值为 '15'
+  answer: C
+  explanation: Python是强类型语言，不会自动在字符串和整数之间进行隐式转换。尝试将字符串与整数相加会引发TypeError。
+- question: 三引号（''' 或 ''''') 主要用于定义什么？
+  options:
+    A: 单行字符串
+    B: 多行字符串
+    C: 包含单引号的字符串
+    D: 包含双引号的字符串
+  answer: B
+  explanation: 三引号用于定义多行字符串，可以包含换行符，常用于长文本或文档字符串（docstring）。
+- question: 以下哪个是Python的保留关键字？
+  options:
+    A: if
+    B: variable
+    C: var
+    D: data
+  answer: A
+  explanation: '`if`是Python的保留关键字，用于条件语句。变量名不能使用保留关键字。'
+- question: 表达式 `2.5e3` 的值是多少？
+  options:
+    A: '2.5003'
+    B: '0.0025'
+    C: 2.5 * 10^3
+    D: '2500'
+  answer: D
+  explanation: '`2.5e3`是科学计数法表示的浮点数，等价于2.5乘以10的3次方，即2500.0。'
+- question: 以下哪个函数可以用于获取变量的数据类型？
+  options:
+    A: gettype()
+    B: typeof()
+    C: type()
+    D: dtype()
+  answer: C
+  explanation: Python内置的`type()`函数用于返回对象的类型。
+- question: 代码 `is_valid = 10 > 5` 执行后，变量is_valid的数据类型是什么？
+  options:
+    A: int
+    B: float
+    C: bool
+    D: str
+  answer: C
+  explanation: 比较运算（如`>`）的结果是布尔值（True或False）。因此，is_valid是bool类型。
+- question: 下列哪个选项不能作为变量名？
+  options:
+    A: 1st_var
+    B: my_var_1
+    C: my_var
+    D: var1
+  answer: A
+  explanation: 变量名不能以数字开头。`1st_var`以数字1开头，因此是非法的。
+- question: 表达式 `int(3.9)` 的结果是什么？
+  options:
+    A: '3.0'
+    B: '4'
+    C: '3'
+    D: 报错
+  answer: C
+  explanation: '`int()`函数将浮点数转换为整数时，会直接截断小数部分（向零取整），而不是四舍五入。'
+- question: 代码 `s = 'It's a nice day.'` 会导致什么问题？
+  options:
+    A: 语法错误
+    B: 变量s的值为 'It's a nice day.'
+    C: 变量s的值为 'It'
+    D: 没有错误
+  answer: A
+  explanation: 字符串中的单引号与定义字符串的单引号冲突，导致语法错误。应使用双引号定义字符串，或使用转义字符。
+- question: 以下关于变量动态类型的描述，正确的是？
+  options:
+    A: 变量必须在使用前声明类型
+    B: 变量一旦赋值，其类型就不能改变
+    C: 同一个变量可以被赋予不同类型的值
+    D: 变量没有类型
+  answer: C
+  explanation: Python是动态类型语言，变量本身没有固定的类型，其类型由所赋的值决定，且可以重新赋值为不同类型的值。
+- question: 表达式 `bool(0)` 的结果是什么？
+  options:
+    A: 'True'
+    B: 'False'
+    C: '0'
+    D: 报错
+  answer: B
+  explanation: '`bool()`函数将值转换为布尔类型。整数0、空字符串、空列表等会被转换为False，非零数字、非空字符串等会被转换为True。'
+- question: 以下哪个是有效的字符串表示？
+  options:
+    A: '''Hello'''
+    B: '''Hello'''
+    C: ‘Hello’（中文引号）
+    D: 以上都是
+  answer: B
+  explanation: 在Python中，字符串必须使用英文字符的单引号或双引号括起来。选项C中的引号是中文引号，不是有效的Python字符串定界符。
+- question: 表达式 `10 % 3` 的结果是什么？
+  options:
+    A: 3.333...
+    B: '3'
+    C: '0'
+    D: '1'
+  answer: D
+  explanation: '`%`是取模运算符，返回除法运算的余数。10除以3的余数是1。'
+- question: 将整数转换为字符串的函数是哪个？
+  options:
+    A: int()
+    B: float()
+    C: str()
+    D: chr()
+  answer: C
+  explanation: '`str()`函数可以将其他类型的数据转换为字符串类型。'
+- question: 以下哪个赋值语句会导致变量被赋值为布尔类型？
+  options:
+    A: x = True
+    B: x = 'True'
+    C: x = 1
+    D: x = 1.0
+  answer: A
+  explanation: '`True`是布尔值，因此`x = True`使得x成为布尔类型。注意''True''是字符串，1和1.0是数字。'
+- question: 代码 `price = 9.99; print(type(price))` 会输出什么？
+  options:
+    A: <class 'int'>
+    B: <class 'decimal'>
+    C: <class 'str'>
+    D: <class 'float'>
+  answer: D
+  explanation: 9.99是浮点数，所以`type(price)`返回`<class 'float'>`。
+- question: 以下关于字符串的说法，错误的是？
+  options:
+    A: 字符串可以用单引号或双引号定义
+    B: 字符串可以与整数相乘
+    C: 字符串可以使用三引号定义多行文本
+    D: 字符串可以与整数相加
+  answer: D
+  explanation: 字符串不能直接与整数相加，会引发TypeError。需要先将整数转换为字符串，或使用字符串格式化方法。
+- question: 表达式 `float(7)` 的结果是什么？
+  options:
+    A: '7'
+    B: 报错
+    C: '''7.0'''
+    D: '7.0'
+  answer: D
+  explanation: '`float()`函数将整数转换为浮点数，结果为7.0。'
+- question: 以下哪个变量名符合Python命名规范且有意义？
+  options:
+    A: a
+    B: student_name
+    C: StudentName
+    D: 1name
+  answer: B
+  explanation: '`student_name`使用蛇形命名法，小写字母加下划线，符合PEP 8规范，且具有描述性。'
+- question: 代码 `x = 5; y = x; x = 10` 执行后，y的值是多少？
+  options:
+    A: '10'
+    B: '5'
+    C: '15'
+    D: 报错
+  answer: B
+  explanation: '`y = x`将x的值（5）赋给y，此后y独立于x。修改x不会影响y的值，所以y仍然是5。'
